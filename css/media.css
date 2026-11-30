@@ -1,4 +1,8 @@
 @media (max-width: 1199.98px) {
+  .hero-copy {
+    transform: translateY(-8px);
+  }
+
   .container {
     max-width: 960px;
   }
@@ -21,13 +25,28 @@
     min-height: 120px;
   }
 
+  .stats-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
+  .stat:last-child {
+    grid-column: 1 / -1;
+    justify-self: center;
+    justify-content: center;
+    width: max-content;
+  }
+
   .footer-grid {
     grid-template-columns: 1.35fr 1fr 1fr;
   }
-
 }
 
 @media (max-width: 991.98px) {
+  .site-nav > .container {
+    padding-right: 10px;
+    padding-left: 10px;
+  }
+
   .service-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 16px;
@@ -47,11 +66,36 @@
 
   #navToggle:checked ~ .navbar-collapse {
     display: block;
-    animation: nav-menu-reveal .2s ease-out both;
+    animation: nav-menu-reveal 0.2s ease-out both;
   }
 
   .site-nav .navbar-nav {
     align-items: stretch;
+    width: 100%;
+    margin: 0 !important;
+  }
+
+  .site-nav .nav-link[aria-current="page"] {
+    background: rgba(0, 196, 232, 0.1);
+    color: var(--navy);
+  }
+
+  .site-nav .nav-link::after {
+    right: auto;
+    left: 4px;
+    width: 28px;
+  }
+
+  .site-nav .nav-link:hover::after {
+    transform: scaleX(0);
+  }
+
+  .site-nav .nav-link:focus-visible::after {
+    transform: scaleX(1);
+  }
+
+  .site-nav .nav-link[aria-current="page"]::after {
+    transform: scaleX(0);
   }
 
   .quote-nav {
@@ -70,14 +114,13 @@
   }
 
   .review-track {
-    --review-card-width: calc((100cqw - 14px) / 2);
+    --review-card-width: calc((100cqw - 62px) / 2);
   }
 
   #review-slide-6:checked ~ .reviews-carousel .review-next-7,
   #review-slide-7:checked ~ .reviews-carousel .review-prev-6 {
     display: grid;
   }
-
 }
 
 @media (max-width: 767.98px) {
@@ -129,7 +172,8 @@
   }
 
   .hero {
-    padding-top: 43px;
+    padding-top: 8px;
+    padding-bottom: 12px;
   }
 
   .hero-inner {
@@ -138,36 +182,46 @@
   }
 
   .hero-copy {
-    padding: 0 0 15px;
+    max-width: 100%;
+    padding: 0 0 8px;
+    transform: none;
   }
 
   .hero h1 {
-    font-size: clamp(32px, 6vw, 42px);
+    max-width: 100%;
+    font-size: clamp(31px, 8.5vw, 38px);
+    line-height: 1.12;
+    margin-bottom: 14px;
   }
 
   .hero-description {
     font-size: 15px;
+    margin-bottom: 12px;
   }
 
   .hero-benefits {
     grid-template-columns: 1fr 1fr;
     column-gap: 8px;
+    row-gap: 6px;
+    margin-bottom: 14px;
     font-size: 14px;
   }
 
   .hero-art {
-    max-width: 450px;
-    margin: 0 auto;
+    max-width: 310px;
+    margin: 12px auto 0;
   }
 
   .trust-wrap {
-    margin-bottom: -58px;
+    margin-top: 24px;
+    margin-bottom: 0;
   }
 
   .trust-strip {
     grid-template-columns: repeat(2, 1fr);
-    gap: 18px 8px;
-    padding: 20px 8px;
+    min-height: 190px;
+    gap: 14px 8px;
+    padding: 18px 10px;
   }
 
   .trust-item {
@@ -194,7 +248,7 @@
   }
 
   .services-section {
-    padding-top: 104px;
+    padding-top: 60px;
   }
 
   .services-intro {
@@ -203,25 +257,115 @@
     margin: 0 0 22px;
   }
 
-  .services-intro h2, .projects-heading h2 {
-    font-size: 30px;
+  .services-intro h2,
+  .projects-heading h2 {
+    font-size: 32px;
   }
 
   .services-intro > p {
     margin: 0;
   }
 
-  .service-carousel, .client-carousel {
+  .service-carousel,
+  .client-carousel {
     margin: 0;
     padding: 0 8px;
   }
 
+  .service-carousel {
+    display: block;
+  }
+
+  .service-carousel .service-viewport {
+    margin: 0 clamp(24px, 7vw, 28px);
+  }
+
+  .service-carousel .carousel-arrow {
+    position: absolute;
+    top: 50%;
+    width: 26px;
+    height: 30px;
+    transform: translateY(-50%);
+    margin: 0;
+    font-size: 17px;
+  }
+
+  .service-carousel .carousel-arrow-prev {
+    left: 0;
+  }
+
+  .service-carousel .carousel-arrow-next {
+    right: 0;
+  }
+
+  .client-carousel {
+    padding: 0 36px;
+  }
+
+  .client-carousel .carousel-arrow-prev {
+    left: 0;
+  }
+
+  .client-carousel .carousel-arrow-next {
+    right: 0;
+  }
+
   .service-grid {
-    gap: 12px;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+    display: contents;
+  }
+
+  .service-track {
+    width: 800%;
+  }
+
+  #service-page-2:checked ~ .service-viewport .service-track {
+    transform: translateX(-12.5%);
+  }
+
+  #service-page-3:checked ~ .service-viewport .service-track {
+    transform: translateX(-25%);
+  }
+
+  #service-page-4:checked ~ .service-viewport .service-track {
+    transform: translateX(-37.5%);
+  }
+
+  #service-page-5:checked ~ .service-viewport .service-track {
+    transform: translateX(-50%);
+  }
+
+  #service-page-6:checked ~ .service-viewport .service-track {
+    transform: translateX(-62.5%);
+  }
+
+  #service-page-7:checked ~ .service-viewport .service-track {
+    transform: translateX(-75%);
+  }
+
+  #service-page-8:checked ~ .service-viewport .service-track {
+    transform: translateX(-87.5%);
+  }
+
+  #service-page-1:checked ~ .service-next-2,
+  #service-page-2:checked ~ .service-prev-2,
+  #service-page-2:checked ~ .service-next-3,
+  #service-page-3:checked ~ .service-prev-3,
+  #service-page-3:checked ~ .service-next-4,
+  #service-page-4:checked ~ .service-prev-4,
+  #service-page-4:checked ~ .service-next-5,
+  #service-page-5:checked ~ .service-prev-5,
+  #service-page-5:checked ~ .service-next-6,
+  #service-page-6:checked ~ .service-prev-6,
+  #service-page-6:checked ~ .service-next-7,
+  #service-page-7:checked ~ .service-prev-7,
+  #service-page-7:checked ~ .service-next-8,
+  #service-page-8:checked ~ .service-prev-8 {
+    display: grid;
   }
 
   .service-card {
+    flex: 0 0 12.5%;
+    min-width: 0;
     min-height: 310px;
     padding: 15px 12px;
   }
@@ -245,7 +389,7 @@
   }
 
   .clients-section h2 {
-    font-size: 26px;
+    font-size: 28px;
   }
 
   .carousel-arrow {
@@ -255,7 +399,12 @@
   }
 
   .service-card h3 {
-    font-size: 19px;
+    font-size: 23px;
+  }
+
+  .line-icon {
+    width: 56px;
+    height: 56px;
   }
 
   .service-card p {
@@ -267,7 +416,7 @@
   }
 
   .section-title {
-    font-size: 29px;
+    font-size: 31px;
   }
 
   .industry-grid {
@@ -276,8 +425,14 @@
   }
 
   .industry-card {
-    min-height: 108px;
+    min-height: 124px;
     font-size: 15px;
+  }
+
+  .industry-card:last-child {
+    grid-column: 1 / -1;
+    justify-self: center;
+    width: calc((100% - 11px) / 2);
   }
 
   .stats-grid {
@@ -287,6 +442,13 @@
 
   .stat {
     justify-content: flex-start;
+  }
+
+  .stat:last-child {
+    grid-column: 1 / -1;
+    justify-self: center;
+    justify-content: center;
+    width: max-content;
   }
 
   .stat-icon {
@@ -310,8 +472,7 @@
   }
 
   .project-filters {
-    justify-content: flex-start;
-    gap: 9px;
+    gap: 8px;
   }
 
   .project-filters label {
@@ -342,7 +503,7 @@
     min-height: 32px;
   }
 
-  .project-copy a {
+  .project-copy .project-category {
     font-size: 14px;
   }
 
@@ -368,20 +529,23 @@
   }
 
   .reason-column {
-    gap: 18px;
+    display: contents;
   }
 
   .team-illustration {
     width: 100%;
-    order: 2;
   }
 
   .reviews {
     gap: 12px;
   }
 
+  .reviews-carousel {
+    margin-inline: 8px;
+  }
+
   .review-track {
-    --review-card-width: 100cqw;
+    --review-card-width: calc(100cqw - 48px);
   }
 
   #review-slide-7:checked ~ .reviews-carousel .review-next-8,
@@ -400,11 +564,11 @@
   }
 
   .review-prev {
-    left: -7px;
+    left: -24px;
   }
 
   .review-next {
-    right: -7px;
+    right: -24px;
   }
 
   .verified {
@@ -422,7 +586,7 @@
   }
 
   .cta-inner h2 {
-    font-size: 28px;
+    font-size: 30px;
   }
 
   .cta-actions {
@@ -473,12 +637,33 @@
   .footer-badges img {
     height: 68px;
   }
-
 }
 
 @media (max-width: 420px) {
+  .hero h1 {
+    font-size: 29px;
+  }
+
+  .hero-description {
+    font-size: 14px;
+  }
+
+  .hero-benefits {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 6px;
+    font-size: 13px;
+  }
+
+  .hero-benefits li {
+    white-space: nowrap;
+  }
+
+  .hero-art {
+    max-width: 310px;
+  }
+
   .service-grid {
-    grid-template-columns: 1fr;
+    display: contents;
   }
 
   .trust-icon {
@@ -514,7 +699,8 @@
     grid-column: auto;
   }
 
-  .project-visual, .project-card:last-child .project-visual {
+  .project-visual,
+  .project-card:last-child .project-visual {
     height: 150px;
   }
 
@@ -542,5 +728,4 @@
   .footer-social {
     justify-content: flex-start;
   }
-
 }
