@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Electronic Visit Verification (EVV) requirements now shape daily operations for virtually every Medicaid-funded homecare agency in the United States. What began as a federal anti-fraud measure has evolved into a complex, state-by-state compliance landscape — with different EVV models, aggregators, deadlines, and penalties depending on where your agency operates. This guide breaks down the federal EVV mandate, the six data elements every state requires, the EVV models and aggregators used across the country, and what non-compliance actually costs an agency." />
+    <title>EVV Requirements by State: What Homecare Agencies Must Know | WebSphere Innovations</title>
+    <link rel="stylesheet" href="../../bootstrap-5.3.9-dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="../../css/article-detail.css" />
+    <link rel="stylesheet" href="evv-requirements-by-state.css" />
+  </head>
+  <body class="article-detail-page healthcare-article-page">
+    <header class="article-detail-header">
+      <div class="article-detail-shell article-detail-header-inner">
+        <a class="article-detail-brand" href="../../home/home.html" aria-label="WebSphere Innovations home">
+          <img src="../../images/shared/websphere-innovations-logo.png" alt="WebSphere Innovations" />
+        </a>
+        <a class="article-detail-back" href="../../healthcare/healthcare.html"><span aria-hidden="true">&#8592;</span> Back to Healthcare</a>
+      </div>
+    </header>
+    <main>
+      <section class="article-detail-hero">
+        <div class="article-detail-shell">
+          <p class="article-detail-category">Healthcare</p>
+          <h1>EVV Requirements by State: What Homecare Agencies Must Know</h1>
+          <p class="article-detail-intro">Electronic Visit Verification (EVV) requirements now shape daily operations for virtually every Medicaid-funded homecare agency in the United States. What began as a federal anti-fraud measure has evolved into a complex, state-by-state compliance landscape — with different EVV models, aggregators, deadlines, and penalties depending on where your agency operates. This guide breaks down the federal EVV mandate, the six data elements every state requires, the EVV models and aggregators used across the country, and what non-compliance actually costs an agency.</p>
+        </div>
+      </section>
+      <section class="article-detail-content">
+        <div class="article-detail-shell">
+          <figure class="article-detail-featured">
+            <img src="../../images/blogs/healthcare/evv-homecare-requirements.jpg" alt="EVV Requirements by State: What Homecare Agencies Must Know" decoding="async" />
+          </figure>
+          <article class="article-detail-body">
+
+
+<h2>What Is EVV and Why Is It Required?</h2>
+
+<p>EVV is a technology-based system that electronically verifies that a home care visit actually took place — confirming who provided the service, who received it, where, when, and what was done. The mandate comes from Section 12006 of the 21st Century Cures Act, signed into federal law in 2016. Its goal is straightforward: improve care quality, reduce fraud, waste, and abuse in Medicaid-funded home care, and increase accountability for visits billed to public programs.</p>
+
+<p>The federal EVV mandate covers two service categories with two different deadlines. States were required to implement EVV for Medicaid <strong>personal care services (PCS)</strong> by 2020 (following good-faith extensions from the original 2019 date), and for <strong>home health care services (HHCS)</strong> by January 1, 2023. The federal requirement applies to Medicaid-funded visits only — private-pay home care is not federally required to use EVV, though individual states or payers may impose their own requirements.</p>
+
+<p>States that fall short face real financial consequences. Under the Cures Act, a non-compliant state&#8217;s Federal Medical Assistance Percentage (FMAP) — the share of Medicaid costs the federal government covers — is reduced on a rising schedule. For personal care services, the reduction began at 0.25% and steps up to a full 1% by the fourth year of non-compliance. For home health services, reductions run from 0.25% in 2023 to 0.75% in 2026, reaching 1% from 2027 onward. Because those lost federal dollars run into the hundreds of millions, state Medicaid agencies have strong incentive to push compliance down onto providers — which is why agency-level enforcement has intensified every year.</p>
+
+<h2>The Six EVV Data Elements Every State Requires</h2>
+
+<p>Regardless of state or EVV model, federal law requires every EVV record to capture six data points for each visit. These are non-negotiable nationwide:</p>
+
+<ul>
+<li><strong>Type of service performed</strong> — the specific service delivered, matched to the CPT or service code on the claim.</li>
+<li><strong>Individual receiving the service</strong> — the Medicaid beneficiary, matched to the eligibility record.</li>
+<li><strong>Individual providing the service</strong> — the caregiver, matched to their NPI and provider enrollment record.</li>
+<li><strong>Date of service</strong> — the calendar date the visit occurred.</li>
+<li><strong>Location of service delivery</strong> — the address where the visit happened, confirming it was at the patient&#8217;s place of residence.</li>
+<li><strong>Time the service begins and ends</strong> — start and end times captured electronically at the point of care.</li>
+</ul>
+
+<p>One of the most common compliance failures is a mismatch between the EVV record and the claim. If your EVV system records a visit from 10:00 AM to 11:00 AM but the claim shows the service starting at 9:45 AM, the visit gets flagged. This typically happens when EVV data is captured in one system and claims are entered in another — the practical fix is a single system that captures visit data and billing data together, as in an integrated <a href="../../home-care-software-development/home-care-software-development.html">home care software platform</a>.</p>
+
+<h3>How visits are verified: mobile apps, IVR, and FOBs</h3>
+
+<p>States generally accept several capture methods. The most common is a <strong>mobile app</strong> with GPS, where caregivers clock in and out from the client&#8217;s home. <strong>Interactive Voice Response (IVR) or telephony</strong> systems let caregivers call a toll-free number from the client&#8217;s home phone to record start and end times. Some states also use <strong>FOB devices</strong> — small tokens in the client&#8217;s home that generate verification codes. Location is typically captured only at clock-in and clock-out; federal guidance has made clear that continuous GPS tracking of caregivers between visits is not required.</p>
+
+<p>Note that not every entry method counts as compliant. For example, Iowa&#8217;s CareBridge system treats manual web-portal entries as a last resort — they are not considered EVV-compliant — and agencies relying on non-GPS devices must use the app or IVR to meet the standard.</p>
+
+<h2>State EVV Models: Open, Hybrid, and State-Mandated</h2>
+
+<p>CMS allows states to choose how they implement EVV, and the model determines how much freedom your agency has in choosing its software. Most states fall into one of these models:</p>
+
+<h3>Open model</h3>
+
+<p>In an open model, the state designates a required <strong>aggregator</strong> — the central system all EVV data must flow into — but agencies can use any compliant EVV tool for point-of-care capture, as long as the data reaches the aggregator in the right format. Georgia is a classic example: the state (via its contractor, Conduent, in partnership with Netsmart/Tellus) provides a state EVV solution at no charge to providers, but agencies may also use an alternative vendor that meets federal requirements, signs the state&#8217;s third-party attestation, and sends data to the state system. Other open-model states include Alabama (HHAeXchange), Indiana (Sandata), and Louisiana (LaSRS).</p>
+
+<h3>Hybrid model</h3>
+
+<p>Hybrid states offer a free state system and also permit third-party integrations under regulated conditions. This is the most common arrangement nationwide. Examples include Illinois (HHAeXchange), Texas (TMHP for state programs with HHAeXchange for managed care), North Carolina (Sandata direct with HHAeXchange for MCOs), and California (CalEVV, built on Sandata).</p>
+
+<h3>State-mandated (closed) model</h3>
+
+<p>A small number of states require agencies to use one specific system with no approved alternatives. Examples include Maryland (ISAS), New Mexico, and South Carolina (both AuthentiCare). In these states there is no integration pathway from a third-party tool — the state&#8217;s system is the only compliant option.</p>
+
+<h3>MCO-driven models</h3>
+
+<p>Some states route EVV through their managed care organizations. Iowa, for instance, uses an MCO-led implementation built on CareBridge, provided at no cost to providers, with alternative vendors required to aggregate into CareBridge for claim submission.</p>
+
+<h2>EVV Aggregators: The Systems Your Data Flows Through</h2>
+
+<p>An <strong>aggregator</strong> is the central hub that collects EVV visit data from agencies (or their vendors), validates it, and matches it to claims before payment. In 2026, the dominant state aggregators are:</p>
+
+<ul>
+<li><strong>Sandata</strong> — the most widely used state aggregator, serving states including Arizona, Connecticut, Delaware, Maryland, Mississippi, North Dakota, Ohio, and Pennsylvania.</li>
+<li><strong>HHAeXchange</strong> — used by California (CalEVV), Illinois, Michigan, Minnesota, New York, and others.</li>
+<li><strong>Tellus/Netsmart</strong> — used by Florida, Nebraska, and several smaller states.</li>
+<li><strong>AuthentiCare</strong> — used by Arkansas, Oklahoma, and others.</li>
+<li><strong>CareBridge</strong> — the aggregator for Iowa&#8217;s MCO-led program.</li>
+</ul>
+
+<p>Aggregator contracts do get re-competed, so the vendor behind your state system can change. What does not change is the principle: your EVV data must reach the aggregator in its required format. If your agency uses a third-party &#8220;Alt-EVV&#8221; vendor rather than the state system, that vendor must complete testing and certification with the aggregator — there is no CMS certification for EVV products; vendor certification happens state by state. Building an aggregator-certified EVV integration is a core part of custom <a href="../../services/services.html">homecare software development services</a>, and certification workflows differ in every state.</p>
+
+<h2>Key State-by-State Differences Agencies Must Watch</h2>
+
+<p>Beyond models and aggregators, the details vary enough that a compliance checklist from one state will not work in another. Watch for:</p>
+
+<ul>
+<li><strong>Which services are covered.</strong> Most states cover personal care and home health services, but some extend EVV to private duty nursing, therapy services, or behavioral health.</li>
+<li><strong>Exemptions — and their removal.</strong> Live-in caregiver exemptions are disappearing. Effective October 1, 2026, Virginia eliminated its live-in caregiver exemption, requiring all agency-directed aides and consumer-directed attendants to log shifts with an EVV-compliant method.</li>
+<li><strong>Training and certification requirements.</strong> Some states require caregiver training or administrator certification before EVV-compliant claims can be submitted.</li>
+<li><strong>Offline and rural capture.</strong> Agencies in low-connectivity areas should confirm whether their state accepts offline visit verification or requires real-time mobile check-in.</li>
+<li><strong>Phased enforcement and capture thresholds.</strong> States increasingly measure <em>how</em> data was captured, not just whether it arrived. Pennsylvania requires 85% of visits to be verified without manual edits (effective January 2025), Minnesota phased its requirement from 50% (January 2026) to 80% (July 2026) — real-time verification on at least 8 of every 10 visits — with visit data due by the 14th of each month (September visits and corrections are due October 14, 2026), and Massachusetts stepped its auto-verified-visit target from 30% up to 50% across 2025–2026.</li>
+<li><strong>Program expansion.</strong> States continue to refine and broaden their EVV programs, adding new service types and ramping up audits as the data becomes available.</li>
+</ul>
+
+<p>Because policies shift with contract renewals and new CMS guidance, always verify current requirements against your state Medicaid agency&#8217;s official EVV page before making billing-critical decisions.</p>
+
+<h2>Penalties for EVV Non-Compliance</h2>
+
+<p>Enforcement hits agencies at two levels: denied or delayed payment, and administrative sanctions. Oversight is also getting sharper nationwide: an October 2026 KFF survey of Medicaid home-care officials in all 50 states found 42 states now use all eight fraud-oversight strategies, and every responding state keeps EVV data in machine-readable files and cross-checks billed claims against EVV data — so EVV gaps increasingly surface automatically as claim-payment flags. The practical consequences include:</p>
+
+<ul>
+<li><strong>Denied claims.</strong> A claim submitted without a matching compliant EVV record can be denied outright. Georgia&#8217;s program is explicit: EVV-related claims must include the required EVV information or they are denied.</li>
+<li><strong>Corrective action plans.</strong> Agencies below capture thresholds are commonly required to submit and follow approved remediation plans — Pennsylvania applies this when providers fall below 85% of visits verified without manual edits for three consecutive months, for example.</li>
+<li><strong>Payment holds and recoupment.</strong> States can hold payments and claw back reimbursements for services that lacked proper EVV verification.</li>
+<li><strong>Monetary and enrollment sanctions.</strong> States may levy fines that scale with severity and frequency, and restrict or sanction an agency&#8217;s Medicaid enrollment.</li>
+<li><strong>Suspension or termination.</strong> Persistent non-compliance can lead to suspension, termination of Medicaid enrollment, or exclusion from government-funded programs — Missouri&#8217;s regulations, for instance, tie visit-data submission directly to claims alignment, with denials and contract termination as the enforcement tools.</li>
+<li><strong>Audit escalation.</strong> Falling below manual-edit or electronic-capture thresholds triggers increased audit frequency, and unresolved discrepancies can invite Medicaid fraud scrutiny.</li>
+</ul>
+
+<p>The trend is unambiguous: manual data entry is becoming unacceptable as states demand real-time, electronically captured verification. Agencies still running paper timesheets or back-entering visits are on borrowed time.</p>
+
+<h2>How EVV-Ready Software Keeps Your Agency Compliant</h2>
+
+<p>Compliance is ultimately a technology problem, and the right platform turns EVV from a burden into background process. Purpose-built homecare software can:</p>
+
+<ul>
+<li><strong>Capture the six data elements automatically</strong> — GPS clock-in/out, caregiver and client identity, service codes, and timestamps at the point of care.</li>
+<li><strong>Integrate with your state&#8217;s aggregator</strong> — certified data feeds to Sandata, HHAeXchange, Tellus, AuthentiCare, or CareBridge, so EVV records and claims always match.</li>
+<li><strong>Flag exceptions before billing</strong> — missed check-ins, mismatched times, and manual edits surface for resolution before claims go out, protecting reimbursement.</li>
+<li><strong>Surface noncompliant visits before state deadlines</strong> — compliance dashboards that flag noncompliant visits <em>by caregiver</em> before the submission deadline (not in next month&#8217;s report), document reasons for manual edits, and surface aggregator import rejections fast. Telephony check-in gives caregivers without smartphones an approved verification method.</li>
+<li><strong>Work offline</strong> — critical for rural caregivers, with data syncing when connectivity returns.</li>
+<li><strong>Produce audit-ready reports</strong> — compliance dashboards and visit verification reports that stand up to state and OIG scrutiny.</li>
+</ul>
+
+<p>Off-the-shelf tools work well in open-model states with straightforward requirements. But multi-state agencies, MCO-contracted providers, and agencies with custom scheduling or billing workflows often outgrow them — which is where <a href="../../enterprise-software-development/enterprise-software-development.html">custom enterprise software development</a> pays for itself. A custom EVV module can be built to your state&#8217;s exact aggregator specifications, certified through the state&#8217;s testing process, and extended with automation such as <a href="../../ai-automation-services/ai-automation-services.html">AI-powered voice verification and scheduling automation</a>.</p>
+
+<h2>EVV Requirements: Frequently Asked Questions</h2>
+
+<div class="article-faq-list"><details name="article-faq" class="article-faq-item"><summary>Is EVV required in every state?</summary><p>Yes — all states must implement EVV for Medicaid-funded personal care and home health services under the 21st Century Cures Act. How they implement it varies: open, hybrid, state-mandated, or MCO-driven models, each with its own designated aggregator. And exemptions are not permanent: Virginia eliminated its live-in caregiver EVV exemption effective October 1, 2026, so agencies should track state bulletins even when currently exempt.</p></details>
+
+<details name="article-faq" class="article-faq-item"><summary>Does EVV apply to private-pay clients?</summary><p>No. The federal mandate covers Medicaid-funded visits only. However, individual states, managed care organizations, or payer contracts may impose EVV-style requirements beyond the federal floor, so check your contracts.</p></details>
+
+<details name="article-faq" class="article-faq-item"><summary>Can I use my own EVV vendor instead of the state&#8217;s system?</summary><p>In open and hybrid states, generally yes — your vendor must meet federal requirements and complete certification testing with your state&#8217;s aggregator. In closed, state-mandated states (such as Maryland, New Mexico, and South Carolina), you must use the designated state system.</p></details>
+
+<details name="article-faq" class="article-faq-item"><summary>What happens if a caregiver forgets to clock in?</summary><p>Manual entries and backdated records are treated as exceptions everywhere, and in some states they are not considered EVV-compliant at all. Agencies need an exception-resolution workflow — ideally inside their scheduling software — that corrects and documents missed verifications before claims are submitted, since high manual-edit rates trigger audits.</p></details>
+
+<details name="article-faq" class="article-faq-item"><summary>How does an EVV software vendor get certified?</summary><p>There is no federal CMS certification for EVV vendors. Vendors certify state by state: they transmit test visits to the state&#8217;s aggregator, pass validation, and receive production credentials and training — a process that must be repeated for every state the vendor serves.</p></details></div>
+
+<p><strong>EVV compliance is too expensive to get wrong — and too routine to do manually.</strong> If your agency operates across multiple states, struggles with aggregator integrations, or needs EVV built into scheduling, billing, and payroll, <a href="../../contact-us/contact-us.html">talk to WebSphere Innovations</a>. We build EVV-ready homecare platforms with certified aggregator integrations, real-time capture, and audit-proof reporting — so your caregivers focus on care and your claims focus on getting paid.</p>
+
+          </article>
+        </div>
+      </section>
+    </main>
+    <footer class="article-detail-footer">
+      <div class="article-detail-shell article-detail-footer-inner">
+        <span>&copy; 2026 WebSphere Innovations (Pvt) Ltd.</span>
+        <a href="../../home/home.html">Home</a>
+      </div>
+    </footer>
+  </body>
+</html>

@@ -194,7 +194,7 @@
 }
 
 .about-story {
-  padding: clamp(36px, 4vw, 56px) 0;
+  padding: clamp(36px, 4vw, 56px) 0 24px;
   background: #fff;
 }
 
@@ -271,12 +271,18 @@
   align-items: flex-start;
   gap: 16px;
   padding: 20px 22px;
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease,
+    border-color 0.2s ease,
+    background-color 0.2s ease;
 }
 
-.about-principle:nth-child(2) {
-  border-color: #c9e8ef;
-  border-left-color: var(--blue);
-  background: linear-gradient(110deg, #eaf8fc 0%, #f7fcfd 100%);
+.about-principle:hover {
+  transform: translateY(-4px);
+  border-color: #c9ddf8;
+  background: #fff;
+  box-shadow: 0 12px 28px rgba(13, 23, 58, 0.12);
 }
 
 .about-principle-icon {
@@ -289,11 +295,6 @@
   background: #dcecff;
   color: var(--blue);
   font-size: 24px;
-}
-
-.about-principle:nth-child(2) .about-principle-icon {
-  background: #d8f1f6;
-  color: #078eae;
 }
 
 .about-principle h3 {
@@ -311,7 +312,7 @@
 }
 
 .about-differences {
-  padding: clamp(52px, 6vw, 80px) 0;
+  padding: 32px 0 clamp(52px, 6vw, 80px);
   background: #fff;
 }
 
@@ -424,7 +425,7 @@
   }
 
   .about-story {
-    padding: 36px 0;
+    padding: 36px 0 24px;
   }
 
   .about-principles,
@@ -450,7 +451,7 @@
   }
 
   .about-differences {
-    padding: 44px 0 48px;
+    padding: 32px 0 48px;
   }
 
   .about-section-heading {

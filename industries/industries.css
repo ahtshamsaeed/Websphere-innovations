@@ -1,0 +1,633 @@
+.industries-hero {
+  min-height: clamp(290px, 24vw, 350px);
+  color: #fff;
+  background-color: var(--navy-deep);
+  background-image:
+    linear-gradient(
+      90deg,
+      rgba(6, 16, 77, 0.96) 0%,
+      rgba(6, 16, 77, 0.88) 43%,
+      rgba(6, 16, 77, 0.3) 100%
+    ),
+    url("../images/industries/industries-we-serve.png");
+  background-position: center, center;
+  background-size: cover;
+}
+
+.industries-hero-inner {
+  display: flex;
+  min-height: inherit;
+  flex-direction: column;
+  padding-top: 20px;
+  padding-bottom: 24px;
+}
+
+.industries-breadcrumbs {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 14px;
+}
+
+.industries-breadcrumbs a,
+.industries-breadcrumbs span {
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.industries-breadcrumbs a:hover {
+  color: #fff;
+  text-decoration: underline;
+}
+
+.industries-hero-copy {
+  max-width: 540px;
+  margin-top: 10px;
+}
+
+.industries-hero-copy h1 {
+  margin: 0 0 14px;
+  font-size: clamp(34px, 4.3vw, 48px);
+  font-weight: 750;
+  line-height: 1.12;
+  letter-spacing: 0.005em;
+}
+
+.industries-hero-copy p {
+  max-width: 515px;
+  margin: 0;
+  color: rgba(255, 255, 255, 0.94);
+  font-size: 16px;
+  line-height: 1.55;
+}
+
+.industries-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 12px 8px;
+  width: min(820px, 100%);
+  margin-top: 20px;
+}
+
+.industry-stat {
+  justify-content: flex-start;
+  gap: 8px;
+  min-width: 0;
+  color: #fff;
+}
+
+.industries-stats-grid .industry-stat:last-child {
+  grid-column: auto;
+  justify-self: stretch;
+  justify-content: flex-start;
+  width: auto;
+}
+
+.industry-stat-icon {
+  display: grid;
+  flex: 0 0 56px;
+  width: 56px;
+  height: 56px;
+  place-items: center;
+  border: 1px solid rgba(190, 224, 255, 0.42);
+  border-radius: 50%;
+  background: rgba(34, 102, 207, 0.3);
+  color: #fff;
+}
+
+.industry-stat-icon svg {
+  width: 34px;
+  height: 34px;
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 1.8;
+}
+
+.industry-stat .stat-number {
+  color: #fff;
+  font-size: clamp(27px, 2.4vw, 31px);
+  font-weight: 750;
+  line-height: 1.05;
+}
+
+.industry-stat small {
+  margin-top: 4px;
+  color: #fff;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.25;
+}
+
+.industry-symbol-library {
+  position: absolute;
+  width: 0;
+  height: 0;
+  overflow: hidden;
+}
+
+.industries-list {
+  padding: 44px 0 74px;
+  background: #f6f8fc;
+}
+
+.industries-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.industry-card {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  justify-content: flex-start;
+  min-width: 0;
+  height: 100%;
+  gap: 0;
+  overflow: hidden;
+  border: 1px solid rgba(13, 30, 75, 0.07);
+  border-radius: 17px;
+  background: #fff;
+  color: var(--ink);
+  box-shadow: 0 5px 18px rgba(13, 30, 75, 0.1);
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.5;
+  padding: 0;
+  text-align: left;
+  transition:
+    transform 0.22s ease,
+    box-shadow 0.22s ease;
+}
+
+.industry-card:hover {
+  transform: translateY(-4px);
+  background: #fff;
+  color: var(--ink);
+  box-shadow: 0 12px 28px rgba(13, 30, 75, 0.15);
+}
+
+.industries-grid .industry-card:last-child {
+  grid-column: auto;
+  justify-self: stretch;
+  width: auto;
+}
+
+.industry-card-image {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1264 / 848;
+  object-fit: cover;
+}
+
+.industry-card-body {
+  position: relative;
+  display: flex;
+  flex: 1;
+  min-height: 302px;
+  flex-direction: column;
+  padding: 38px 18px 20px;
+}
+
+.industry-card .industry-card-icon {
+  position: absolute;
+  top: -34px;
+  left: 16px;
+  display: grid;
+  width: 68px;
+  height: 68px;
+  place-items: center;
+  border: 5px solid #fff;
+  border-radius: 50%;
+  background: #f0f5ff;
+  color: #1762d7;
+  font-size: 16px;
+  line-height: 1;
+}
+
+.industry-card-icon svg {
+  width: 32px;
+  height: 32px;
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 2;
+}
+
+.industry-card h2 {
+  margin: 4px 0 10px;
+  color: var(--navy);
+  font-size: 19px;
+  font-weight: 740;
+  line-height: 1.25;
+  letter-spacing: -0.015em;
+}
+
+.industry-card p {
+  margin: 0 0 14px;
+  color: #3f4654;
+  font-size: 14px;
+  line-height: 1.55;
+}
+
+.industry-card ul {
+  display: grid;
+  gap: 7px;
+  margin: auto 0 0;
+  padding: 0;
+  color: #273248;
+  font-size: 13px;
+  line-height: 1.35;
+  list-style: none;
+}
+
+.industry-card li {
+  position: relative;
+  padding-left: 17px;
+}
+
+.industry-card li::before {
+  position: absolute;
+  top: 0.43em;
+  left: 0;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--cyan);
+  content: "";
+}
+
+.industries-benefits {
+  padding: 8px 0 74px;
+  background: #fff;
+}
+
+.industries-benefits-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.industry-benefit {
+  min-width: 0;
+  min-height: 238px;
+  padding: 24px;
+  border: 1px solid #cfe0f8;
+  border-left: 4px solid var(--blue);
+  border-radius: 16px;
+  background: linear-gradient(110deg, #edf5ff 0%, #f7faff 100%);
+  box-shadow: 0 8px 20px rgba(13, 23, 58, 0.1);
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease,
+    border-color 0.2s ease;
+}
+
+.industry-benefit:hover {
+  transform: translateY(-4px);
+  border-color: #c9ddf8;
+  border-left-color: var(--blue);
+  background: #fff;
+  box-shadow: 0 12px 28px rgba(13, 23, 58, 0.1);
+}
+
+.industry-benefit-image {
+  display: block;
+  width: 64px;
+  height: 64px;
+  margin-bottom: 16px;
+  padding: 9px;
+  border-radius: 16px;
+  background: #eff6ff;
+  object-fit: contain;
+}
+
+.industry-benefit h2 {
+  margin: 0 0 8px;
+  color: var(--navy);
+  font-size: 20px;
+  font-weight: 750;
+  line-height: 1.3;
+}
+
+.industry-benefit p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 15px;
+  line-height: 1.65;
+}
+
+.industries-cta-section {
+  padding: 0 0 76px;
+  background: #fff;
+}
+
+.industries-cta {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 0.92fr);
+  align-items: center;
+  gap: 35px;
+  min-height: 330px;
+  padding: 34px 42px;
+  overflow: hidden;
+  border: 1px solid #e7eefb;
+  border-radius: 22px;
+  background: linear-gradient(118deg, #f3f7ff 0%, #edf7ff 100%);
+}
+
+.industries-cta-copy h2 {
+  max-width: 600px;
+  margin: 0 0 14px;
+  color: var(--navy);
+  font-size: clamp(26px, 3vw, 36px);
+  font-weight: 750;
+  line-height: 1.2;
+  letter-spacing: -0.025em;
+}
+
+.industries-cta-copy p {
+  max-width: 510px;
+  margin: 0 0 22px;
+  color: #465166;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.industries-cta-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.industries-cta-actions .btn {
+  min-height: 46px;
+  padding: 11px 20px;
+  border-radius: 8px;
+  font-weight: 650;
+}
+
+.industries-cta-actions .btn-outline-primary {
+  border-color: var(--navy);
+  color: var(--navy);
+}
+
+.industries-cta-actions .btn-outline-primary:hover {
+  background: var(--navy);
+  color: #fff;
+}
+
+.industries-cta-image {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 275px;
+  object-fit: contain;
+}
+
+@media (max-width: 1199.98px) {
+  .industries-grid {
+    gap: 18px;
+  }
+
+  .industry-card-body {
+    min-height: 320px;
+    padding-right: 15px;
+    padding-left: 15px;
+  }
+
+  .industry-card h2 {
+    font-size: 18px;
+  }
+
+  .industry-card p {
+    font-size: 13px;
+  }
+}
+
+@media (max-width: 991.98px) {
+  .industries-hero {
+    background-position:
+      center,
+      60% center;
+  }
+
+  .industries-stats-grid {
+    width: min(820px, 100%);
+  }
+
+  .industries-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+  }
+
+  .industry-card-body {
+    min-height: 285px;
+    padding-right: 20px;
+    padding-left: 20px;
+  }
+
+  .industry-card h2 {
+    font-size: 20px;
+  }
+
+  .industry-card p {
+    font-size: 14px;
+  }
+
+  .industries-benefits-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .industries-cta {
+    gap: 24px;
+    padding: 30px;
+  }
+}
+
+@media (max-width: 767.98px) {
+  .industries-hero {
+    min-height: 370px;
+    background-position:
+      center,
+      67% center;
+    background-image:
+      linear-gradient(
+        90deg,
+        rgba(6, 16, 77, 0.97) 0%,
+        rgba(6, 16, 77, 0.88) 65%,
+        rgba(6, 16, 77, 0.72) 100%
+      ),
+      url("../images/industries/industries-we-serve.png");
+  }
+
+  .industries-hero-inner {
+    min-height: 370px;
+    padding-top: 18px;
+    padding-bottom: 22px;
+  }
+
+  .industries-hero-copy {
+    max-width: 520px;
+    margin-top: 14px;
+  }
+
+  .industries-hero-copy h1 {
+    max-width: 450px;
+    font-size: clamp(32px, 7vw, 42px);
+  }
+
+  .industries-stats-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 12px 8px;
+  }
+
+  .industry-stat {
+    gap: 6px;
+  }
+
+  .industry-stat-icon {
+    flex-basis: 50px;
+    width: 50px;
+    height: 50px;
+  }
+
+  .industry-stat-icon svg {
+    width: 29px;
+    height: 29px;
+  }
+
+  .industry-stat .stat-number {
+    font-size: 26px;
+  }
+
+  .industry-stat small {
+    font-size: 13px;
+  }
+
+  .industries-benefits-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .industry-benefit {
+    min-height: 0;
+    padding: 22px;
+  }
+
+  .industries-list {
+    padding-top: 32px;
+  }
+
+  .industries-cta {
+    grid-template-columns: 1fr;
+    gap: 18px;
+    padding: 26px;
+  }
+
+  .industries-cta-image {
+    max-height: 240px;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .industries-hero {
+    min-height: 390px;
+    background-position:
+      center,
+      72% center;
+  }
+
+  .industries-hero-inner {
+    min-height: 390px;
+  }
+
+  .industries-hero-copy p {
+    font-size: 15px;
+  }
+
+  .industries-stats-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    width: 100%;
+    gap: 12px 8px;
+  }
+
+  .industry-stat-icon {
+    flex-basis: 48px;
+    width: 48px;
+    height: 48px;
+  }
+
+  .industry-stat .stat-number {
+    font-size: 25px;
+  }
+
+  .industry-stat small {
+    font-size: 12px;
+  }
+
+  .industries-stats-grid .industry-stat:last-child {
+    grid-column: 1 / -1;
+    justify-self: center;
+    width: max-content;
+  }
+
+  .industries-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .industry-card-body {
+    min-height: 275px;
+    padding-right: 20px;
+    padding-left: 20px;
+  }
+
+  .industry-card h2 {
+    font-size: 21px;
+  }
+
+  .industries-benefits {
+    padding-top: 0;
+    padding-bottom: 54px;
+  }
+
+  .industry-benefit {
+    min-height: 0;
+    padding: 22px;
+  }
+
+  .industries-cta-section {
+    padding-bottom: 55px;
+  }
+
+  .industries-cta {
+    gap: 12px;
+    padding: 22px 19px;
+    border-radius: 16px;
+  }
+
+  .industries-cta-copy h2 {
+    font-size: 27px;
+  }
+
+  .industries-cta-copy p {
+    font-size: 15px;
+  }
+
+  .industries-cta-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .industries-cta-actions .btn {
+    width: 100%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .industry-card,
+  .industry-benefit {
+    transition: none;
+  }
+}

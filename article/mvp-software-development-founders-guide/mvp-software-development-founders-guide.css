@@ -1,0 +1,32 @@
+.article-detail-page .article-detail-body img,
+.article-detail-page .article-detail-body figure {
+  max-width: 100%;
+  height: auto;
+}
+
+.article-detail-page .article-detail-body table {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  overflow-x: auto;
+  border-collapse: collapse;
+  -webkit-overflow-scrolling: touch;
+}
+
+.article-detail-page .article-detail-body th,
+.article-detail-page .article-detail-body td {
+  min-width: 120px;
+  padding: 10px 12px;
+  border: 1px solid #dce5f1;
+  text-align: left;
+  vertical-align: top;
+}
+
+.article-detail-page .article-detail-body th {
+  background: #f3f7fd;
+  color: #061252;
+}
+
+.article-detail-page .article-detail-body .wp-block-table {
+  margin-bottom: 24px;
+}

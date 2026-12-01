@@ -1,0 +1,31 @@
+﻿.healthcare-article-page .article-detail-featured img {
+  max-height: 470px;
+  object-fit: cover;
+}
+
+.healthcare-article-page .article-detail-body figure.wp-block-table {
+  max-width: 100%;
+  overflow-x: auto;
+}
+
+.healthcare-article-page .article-detail-body table {
+  width: 100%;
+  min-width: 620px;
+  border-collapse: collapse;
+  color: inherit;
+  font-size: 0.94em;
+}
+
+.healthcare-article-page .article-detail-body th,
+.healthcare-article-page .article-detail-body td {
+  padding: 10px 12px;
+  border: 1px solid #dce5f1;
+  text-align: left;
+  vertical-align: top;
+}
+
+.healthcare-article-page .article-detail-body th {
+  background: #f3f7fd;
+  color: #061252;
+  font-weight: 700;
+}

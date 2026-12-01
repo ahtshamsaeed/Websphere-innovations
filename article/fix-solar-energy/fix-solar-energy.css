@@ -1,0 +1,9 @@
+.article-detail-tag {
+  margin-top: 30px;
+  color: #5b6475;
+  font-size: 14px;
+}
+
+.article-detail-tag a {
+  margin-left: 5px;
+}

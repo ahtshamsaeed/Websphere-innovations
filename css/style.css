@@ -160,6 +160,20 @@ a {
   font-size: 25px;
 }
 
+.social-links a svg {
+  display: block;
+  width: 16px;
+  height: 16px;
+  fill: currentColor;
+}
+
+.footer-social a svg {
+  display: block;
+  width: 24px;
+  height: 24px;
+  fill: currentColor;
+}
+
 .site-nav {
   min-height: 82px;
   background: #fff;
@@ -167,8 +181,7 @@ a {
 }
 
 .nav-toggle-checkbox,
-.carousel-state,
-.project-filter-state {
+.carousel-state {
   position: absolute;
   width: 1px;
   height: 1px;
@@ -996,7 +1009,7 @@ a {
   gap: 9px 10px;
 }
 
-.project-filters label {
+.project-filters a {
   display: inline-flex;
   min-height: 42px;
   align-items: center;
@@ -1012,6 +1025,7 @@ a {
   line-height: 1.2;
   text-align: center;
   white-space: nowrap;
+  text-decoration: none;
   transition:
     background-color 0.18s ease,
     border-color 0.18s ease,
@@ -1020,9 +1034,8 @@ a {
   cursor: pointer;
 }
 
-.project-filters label:hover,
-.project-filter-state:focus-visible + label,
-.project-filter-state:checked + label {
+.project-filters a:hover,
+.project-filters a:focus-visible {
   border-color: var(--navy);
   background: var(--navy);
   color: #fff;
@@ -1033,10 +1046,6 @@ a {
   display: grid;
   grid-template-columns: repeat(5, minmax(0, 1fr));
   gap: 20px;
-}
-
-.project-card[hidden] {
-  display: none;
 }
 
 .project-card {
@@ -1116,17 +1125,50 @@ a {
 }
 
 .projects-button {
-  margin-top: 21px;
   border-radius: 8px;
   padding: 11px 25px;
 }
 
-.projects-button [aria-hidden="true"] {
-  margin-left: 12px;
+.projects-more {
+  margin-top: 21px;
+  text-align: center;
 }
 
-.projects-button[hidden] {
+.projects-more > summary {
+  display: inline-flex;
+  align-items: center;
+  list-style: none;
+  cursor: pointer;
+}
+
+.projects-more > summary::-webkit-details-marker {
   display: none;
+}
+
+.projects-more:not([open]) > .project-grid-more {
+  display: none;
+}
+
+.projects-more[open] > .project-grid-more {
+  display: grid;
+}
+
+.projects-button-collapse,
+.projects-more[open] .projects-button-expand {
+  display: none;
+}
+
+.projects-more[open] .projects-button-collapse {
+  display: inline;
+}
+
+.projects-more[open] .project-grid-more {
+  margin-top: 20px;
+  text-align: left;
+}
+
+.projects-button [aria-hidden="true"] {
+  margin-left: 12px;
 }
 
 .clients-section {
@@ -1415,14 +1457,16 @@ a {
 }
 
 #review-slide-2:checked ~ .reviews-carousel .review-track {
-  transform: translateX(calc(0px - var(--review-card-width) - var(--review-gap)));
+  transform: translateX(
+    calc(0px - var(--review-card-width) - var(--review-gap))
+  );
 }
 
 #review-slide-3:checked ~ .reviews-carousel .review-track {
   transform: translateX(
     calc(
-      0px - var(--review-card-width) - var(--review-gap) - var(--review-card-width) -
-        var(--review-gap)
+      0px - var(--review-card-width) - var(--review-gap) -
+        var(--review-card-width) - var(--review-gap)
     )
   );
 }
@@ -1430,8 +1474,9 @@ a {
 #review-slide-4:checked ~ .reviews-carousel .review-track {
   transform: translateX(
     calc(
-      0px - var(--review-card-width) - var(--review-gap) - var(--review-card-width) -
-        var(--review-gap) - var(--review-card-width) - var(--review-gap)
+      0px - var(--review-card-width) - var(--review-gap) -
+        var(--review-card-width) - var(--review-gap) -
+        var(--review-card-width) - var(--review-gap)
     )
   );
 }
@@ -1439,8 +1484,9 @@ a {
 #review-slide-5:checked ~ .reviews-carousel .review-track {
   transform: translateX(
     calc(
-      0px - var(--review-card-width) - var(--review-gap) - var(--review-card-width) -
-        var(--review-gap) - var(--review-card-width) - var(--review-gap) -
+      0px - var(--review-card-width) - var(--review-gap) -
+        var(--review-card-width) - var(--review-gap) -
+        var(--review-card-width) - var(--review-gap) -
         var(--review-card-width) - var(--review-gap)
     )
   );
@@ -1449,9 +1495,11 @@ a {
 #review-slide-6:checked ~ .reviews-carousel .review-track {
   transform: translateX(
     calc(
-      0px - var(--review-card-width) - var(--review-gap) - var(--review-card-width) -
-        var(--review-gap) - var(--review-card-width) - var(--review-gap) -
-        var(--review-card-width) - var(--review-gap) - var(--review-card-width) - var(--review-gap)
+      0px - var(--review-card-width) - var(--review-gap) -
+        var(--review-card-width) - var(--review-gap) -
+        var(--review-card-width) - var(--review-gap) -
+        var(--review-card-width) - var(--review-gap) -
+        var(--review-card-width) - var(--review-gap)
     )
   );
 }
@@ -1459,10 +1507,12 @@ a {
 #review-slide-7:checked ~ .reviews-carousel .review-track {
   transform: translateX(
     calc(
-      0px - var(--review-card-width) - var(--review-gap) - var(--review-card-width) -
-        var(--review-gap) - var(--review-card-width) - var(--review-gap) -
-        var(--review-card-width) - var(--review-gap) - var(--review-card-width) -
-        var(--review-gap) - var(--review-card-width) - var(--review-gap)
+      0px - var(--review-card-width) - var(--review-gap) -
+        var(--review-card-width) - var(--review-gap) -
+        var(--review-card-width) - var(--review-gap) -
+        var(--review-card-width) - var(--review-gap) -
+        var(--review-card-width) - var(--review-gap) -
+        var(--review-card-width) - var(--review-gap)
     )
   );
 }
@@ -1470,10 +1520,12 @@ a {
 #review-slide-8:checked ~ .reviews-carousel .review-track {
   transform: translateX(
     calc(
-      0px - var(--review-card-width) - var(--review-gap) - var(--review-card-width) -
-        var(--review-gap) - var(--review-card-width) - var(--review-gap) -
-        var(--review-card-width) - var(--review-gap) - var(--review-card-width) -
-        var(--review-gap) - var(--review-card-width) - var(--review-gap) -
+      0px - var(--review-card-width) - var(--review-gap) -
+        var(--review-card-width) - var(--review-gap) -
+        var(--review-card-width) - var(--review-gap) -
+        var(--review-card-width) - var(--review-gap) -
+        var(--review-card-width) - var(--review-gap) -
+        var(--review-card-width) - var(--review-gap) -
         var(--review-card-width) - var(--review-gap)
     )
   );

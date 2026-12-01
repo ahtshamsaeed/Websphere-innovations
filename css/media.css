@@ -7,10 +7,34 @@
     max-width: 960px;
   }
 
+  .site-nav .brand-logo {
+    width: 140px;
+  }
+
+  .site-nav .navbar-collapse {
+    gap: 5px;
+  }
+
+  .site-nav .navbar-nav {
+    flex-wrap: nowrap;
+    gap: 0;
+  }
+
+  .site-nav .nav-item {
+    flex: 0 0 auto;
+  }
+
   .site-nav .nav-link {
-    padding-right: 7px;
-    padding-left: 7px;
-    font-size: 14px;
+    padding: 8px 4px;
+    font-size: 12px;
+    white-space: nowrap;
+  }
+
+  .quote-nav {
+    flex: 0 0 auto;
+    padding: 9px 13px;
+    font-size: 13px;
+    white-space: nowrap;
   }
 
   .service-card {
@@ -73,6 +97,10 @@
     align-items: stretch;
     width: 100%;
     margin: 0 !important;
+  }
+
+  .site-nav .nav-link {
+    font-size: 14px;
   }
 
   .site-nav .nav-link[aria-current="page"] {
@@ -475,7 +503,7 @@
     gap: 8px;
   }
 
-  .project-filters label {
+  .project-filters a {
     font-size: 14px;
     padding: 7px 10px;
   }
