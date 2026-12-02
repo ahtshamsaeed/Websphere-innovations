@@ -38,23 +38,52 @@
   align-items: center;
   gap: 8px;
   padding: 9px 14px;
-  border: 1px solid #dce5f1;
+  border: 1px solid #061252;
   border-radius: 999px;
-  color: #061252;
+  background: #061252;
+  box-shadow: 0 5px 14px rgba(6, 18, 82, 0.14);
+  color: #fff;
   font-size: 14px;
   font-weight: 700;
   text-decoration: none;
   transition:
+    transform 0.2s ease,
     border-color 0.2s ease,
     background-color 0.2s ease,
-    color 0.2s ease;
+    box-shadow 0.2s ease;
 }
 
 .article-detail-back:hover,
 .article-detail-back:focus-visible {
+  transform: translateY(-1px);
   border-color: #0780df;
-  background: #eef6ff;
-  color: #075cb6;
+  background: #0780df;
+  box-shadow: 0 7px 18px rgba(6, 18, 82, 0.18);
+  color: #fff;
+}
+
+.article-detail-back:focus-visible {
+  outline: 3px solid rgba(8, 127, 215, 0.35);
+  outline-offset: 3px;
+}
+
+@media (max-width: 640px) {
+  .article-detail-header-inner {
+    min-height: 66px;
+    gap: 12px;
+  }
+
+  .article-detail-brand img {
+    width: min(185px, 44vw);
+  }
+
+  .article-detail-back {
+    min-height: 38px;
+    gap: 6px;
+    padding: 7px 8px;
+    font-size: 12px;
+    white-space: nowrap;
+  }
 }
 
 .article-detail-hero {
