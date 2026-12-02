@@ -19,7 +19,7 @@
       rgba(6, 16, 77, 0.7) 58%,
       rgba(6, 16, 77, 0.2)
     ),
-    url("../images/case-studies/case-studies.png") center / cover no-repeat;
+    url("../images/case-studies/case-studies.webp") center / cover no-repeat;
   background-color: #06104d;
   background-position: center;
   background-size:
@@ -452,7 +452,7 @@
         rgba(6, 16, 77, 0.91) 54%,
         rgba(6, 16, 77, 0.84) 100%
       ),
-      url("../images/case-studies/case-studies.png");
+      url("../images/case-studies/case-studies.webp");
     background-position:
       center,
       right bottom;

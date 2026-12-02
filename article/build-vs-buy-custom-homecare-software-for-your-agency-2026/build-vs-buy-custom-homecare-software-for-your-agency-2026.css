@@ -8,6 +8,11 @@
   overflow-x: auto;
 }
 
+.healthcare-article-page .article-detail-body .article-table-scroll {
+  max-width: 100%;
+  overflow-x: auto;
+}
+
 .healthcare-article-page .article-detail-body table {
   width: 100%;
   min-width: 620px;
