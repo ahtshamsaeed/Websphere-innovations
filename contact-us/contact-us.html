@@ -269,12 +269,13 @@
             >
               <div class="contact-fields">
                 <div class="contact-field">
-                  <label for="company-name">Company/Individual Name</label>
+                  <label for="company-name">Company/Individual Name*</label>
                   <input
                     id="company-name"
                     name="Company/Individual Name"
                     type="text"
                     placeholder="Enter your company or individual name"
+                    required
                   />
                 </div>
                 <div class="contact-field">
@@ -288,7 +289,7 @@
                   />
                 </div>
                 <div class="contact-field">
-                  <label for="contact-phone">Phone Number / Whatsapp</label>
+                  <label for="contact-phone">Phone Number / Whatsapp*</label>
                   <input
                     id="contact-phone"
                     name="Phone Number / Whatsapp"
@@ -298,7 +299,7 @@
                   />
                 </div>
                 <div class="contact-field">
-                  <label for="contact-email">Email</label>
+                  <label for="contact-email">Email*</label>
                   <input
                     id="contact-email"
                     name="Email"
@@ -766,5 +767,37 @@
         </div>
       </div>
     </footer>
+    <script>
+      const contactForm = document.querySelector(".contact-form");
+      const requiredTextFields = contactForm.querySelectorAll(
+        'input[required]:not([type="checkbox"]), textarea[required]',
+      );
+      requiredTextFields.forEach((field) => {
+        const validateNotBlank = () => {
+          field.setCustomValidity(
+            field.value.trim() ? "" : "This field is required.",
+          );
+        };
+        field.addEventListener("input", validateNotBlank);
+        validateNotBlank();
+      });
+
+      const interestOptions = contactForm.querySelectorAll(
+        '.contact-interest input[type="checkbox"]',
+      );
+      const requiredInterest = interestOptions[0];
+      const validateInterest = () => {
+        const hasSelection = Array.from(interestOptions).some(
+          (option) => option.checked,
+        );
+        requiredInterest.setCustomValidity(
+          hasSelection ? "" : "Please select at least one area of interest.",
+        );
+      };
+      interestOptions.forEach((option) => {
+        option.addEventListener("change", validateInterest);
+      });
+      validateInterest();
+    </script>
   </body>
 </html>
