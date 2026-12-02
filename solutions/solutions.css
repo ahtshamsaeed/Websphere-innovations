@@ -14,7 +14,7 @@
       rgba(6, 16, 77, 0.91) 40%,
       rgba(6, 16, 77, 0.35) 100%
     ),
-    url("../images/solutions/solutions-hero-background.png");
+    url("../images/solutions/solutions-hero-background.webp");
   background-position:
     center,
     right center;
@@ -360,7 +360,7 @@
       rgba(6, 16, 77, 1) 44%,
       rgba(6, 16, 77, 1) 100%
     ),
-    url("../images/solutions/ai-powered-automation-communication.png");
+    url("../images/solutions/ai-powered-automation-communication.webp");
   background-position: left center;
   background-size: cover;
   color: #fff;
@@ -613,7 +613,7 @@
       rgba(6, 16, 77, 0.8) 55%,
       rgba(6, 16, 77, 0.35) 100%
     ),
-    url("../images/solutions/solutions-cta-background.png");
+    url("../images/solutions/solutions-cta-background.webp");
   background-position:
     center,
     right center;
@@ -727,7 +727,7 @@
         rgba(6, 16, 77, 0.88) 65%,
         rgba(6, 16, 77, 0.7) 100%
       ),
-      url("../images/solutions/solutions-hero-background.png");
+      url("../images/solutions/solutions-hero-background.webp");
     background-position:
       center,
       65% center;
@@ -801,7 +801,7 @@
         rgba(6, 16, 77, 0.76) 0%,
         rgba(6, 16, 77, 0.94) 100%
       ),
-      url("../images/solutions/ai-powered-automation-communication.png");
+      url("../images/solutions/ai-powered-automation-communication.webp");
     background-position: left center;
   }
 

@@ -13,7 +13,7 @@
       rgba(6, 16, 77, 0.87) 56%,
       rgba(6, 16, 77, 0.62) 100%
     ),
-    url("../images/services/services-hero-background.png") center / cover
+    url("../images/services/services-hero-background.webp") center / cover
       no-repeat;
   color: #fff;
 }

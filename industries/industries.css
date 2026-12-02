@@ -9,7 +9,7 @@
       rgba(6, 16, 77, 0.88) 43%,
       rgba(6, 16, 77, 0.3) 100%
     ),
-    url("../images/industries/industries-we-serve.png");
+    url("../images/industries/industries-we-serve.webp");
   background-position: center, center;
   background-size: cover;
 }
@@ -460,7 +460,7 @@
         rgba(6, 16, 77, 0.88) 65%,
         rgba(6, 16, 77, 0.72) 100%
       ),
-      url("../images/industries/industries-we-serve.png");
+      url("../images/industries/industries-we-serve.webp");
   }
 
   .industries-hero-inner {
