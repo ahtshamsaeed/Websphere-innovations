@@ -535,7 +535,7 @@
             <a
               class="industry-card"
               href="../contact-us/contact-us.html#contact-form"
-              ><span>🛒</span>Ecommerce &amp;<br />Retail</a
+              ><span>&#x1F6D2;&#xFE0E;</span>Ecommerce &amp;<br />Retail</a
             >
             <a
               class="industry-card"
@@ -634,24 +634,80 @@
                 <span class="text-nowrap">Real Results</span>
               </h2>
             </div>
-            <nav class="project-filters" aria-label="Project categories">
-              <a href="../article/article.html">All</a>
-              <a href="../codeigniter/codeigniter.html">CodeIgniter</a>
-              <a href="../education/education.html">Education</a>
-              <a href="../healthcare/healthcare.html">Healthcare</a>
-              <a href="../laravel/laravel.html">Laravel</a>
-              <a href="../react/react.html">React</a>
-              <a href="../shopify/shopify.html">Shopify</a>
-              <a href="../software-development/software-development.html"
-                >Software Development</a
+            <nav
+              class="project-filters"
+              aria-label="Filter projects by category"
+            >
+              <button
+                type="button"
+                data-project-filter="all"
+                aria-pressed="true"
               >
-              <a href="../wordpress/wordpress.html">WordPress</a>
+                All
+              </button>
+              <button
+                type="button"
+                data-project-filter="codeigniter"
+                aria-pressed="false"
+              >
+                CodeIgniter
+              </button>
+              <button
+                type="button"
+                data-project-filter="education"
+                aria-pressed="false"
+              >
+                Education
+              </button>
+              <button
+                type="button"
+                data-project-filter="healthcare"
+                aria-pressed="false"
+              >
+                Healthcare
+              </button>
+              <button
+                type="button"
+                data-project-filter="laravel"
+                aria-pressed="false"
+              >
+                Laravel
+              </button>
+              <button
+                type="button"
+                data-project-filter="react"
+                aria-pressed="false"
+              >
+                React
+              </button>
+              <button
+                type="button"
+                data-project-filter="shopify"
+                aria-pressed="false"
+              >
+                Shopify
+              </button>
+              <button
+                type="button"
+                data-project-filter="software-development"
+                aria-pressed="false"
+              >
+                Software Development
+              </button>
+              <button
+                type="button"
+                data-project-filter="wordpress"
+                aria-pressed="false"
+              >
+                WordPress
+              </button>
             </nav>
           </div>
           <div class="project-grid" id="project-grid">
             <article
               class="project-card"
               data-categories="software-development"
+              data-featured
             >
               <div class="project-visual">
                 <img
@@ -675,12 +731,16 @@
                 </p>
                 <a
                   class="project-category"
-                  href="../software-development/software-development.html"
+                  href="../article/healthcare-software-compliance-hipaa-hl7-fhir-explained/healthcare-software-compliance-hipaa-hl7-fhir-explained.html"
                   >Software Development</a
                 >
               </div>
             </article>
-            <article class="project-card" data-categories="education">
+            <article
+              class="project-card"
+              data-categories="education"
+              data-featured
+            >
               <div class="project-visual">
                 <img
                   class="project-image"
@@ -699,12 +759,18 @@
                   fees, communication, and student information in one organised
                   environment.
                 </p>
-                <a class="project-category" href="../education/education.html"
+                <a
+                  class="project-category"
+                  href="../article/school-management-system-features-every-school-needs/school-management-system-features-every-school-needs.html"
                   >Education</a
                 >
               </div>
             </article>
-            <article class="project-card" data-categories="healthcare">
+            <article
+              class="project-card"
+              data-categories="healthcare"
+              data-featured
+            >
               <div class="project-visual">
                 <img
                   class="project-image"
@@ -722,12 +788,18 @@
                   visit, every caregiver shift, every invoice, and every client
                   relationship runs through the schedule.
                 </p>
-                <a class="project-category" href="../healthcare/healthcare.html"
+                <a
+                  class="project-category"
+                  href="../article/caregiver-scheduling-software-features-that-actually-matter/caregiver-scheduling-software-features-that-actually-matter.html"
                   >Healthcare</a
                 >
               </div>
             </article>
-            <article class="project-card" data-categories="codeigniter">
+            <article
+              class="project-card"
+              data-categories="codeigniter"
+              data-featured
+            >
               <div class="project-visual">
                 <img
                   class="project-image"
@@ -746,12 +818,16 @@
                 </p>
                 <a
                   class="project-category"
-                  href="../codeigniter/codeigniter.html"
+                  href="../article/gatorade-5v5-usa/gatorade-5v5-usa.html"
                   >CodeIgniter</a
                 >
               </div>
             </article>
-            <article class="project-card" data-categories="codeigniter">
+            <article
+              class="project-card"
+              data-categories="codeigniter"
+              data-featured
+            >
               <div class="project-visual">
                 <img
                   class="project-image"
@@ -771,284 +847,301 @@
                 </p>
                 <a
                   class="project-category"
-                  href="../codeigniter/codeigniter.html"
+                  href="../article/amigos-engineering/amigos-engineering.html"
                   >CodeIgniter</a
                 >
               </div>
             </article>
+            <article hidden class="project-card" data-categories="codeigniter">
+              <div class="project-visual">
+                <img
+                  class="project-image"
+                  src="../images/home/projects/open-marketing.jpg"
+                  alt="Open Marketing Space website"
+                />
+              </div>
+              <div class="project-copy">
+                <h3>Open Marketing</h3>
+                <p>
+                  Designed and developed a bold, user-focused website for OMS
+                  - Open Marketing Space, an innovative platform reshaping the
+                  marketing landscape. OMS simplifies the traditional
+                  complexities of ad agencies and marketing firms, offering a
+                  fresh, streamlined approach for modern marketers.
+                </p>
+                <a
+                  class="project-category"
+                  href="../article/open-marketing/open-marketing.html"
+                  >CodeIgniter</a
+                >
+              </div>
+            </article>
+            <article hidden class="project-card" data-categories="codeigniter">
+              <div class="project-visual">
+                <img
+                  class="project-image"
+                  src="../images/home/projects/leadaxels.jpg"
+                  alt="Leadaxels marketplace"
+                />
+              </div>
+              <div class="project-copy">
+                <h3>Leadaxels</h3>
+                <p>
+                  Developed a Fiverr-style service and goods marketplace where
+                  businesses create gigs, sell products, and engage with
+                  followers via feeds.
+                </p>
+                <a
+                  class="project-category"
+                  href="../article/leadaxels/leadaxels.html"
+                  >CodeIgniter</a
+                >
+              </div>
+            </article>
+            <article hidden class="project-card" data-categories="codeigniter">
+              <div class="project-visual">
+                <img
+                  class="project-image"
+                  src="../images/home/projects/torus-academy.jpg"
+                  alt="Torus Academy education platform"
+                />
+              </div>
+              <div class="project-copy">
+                <h3>Torus Academy</h3>
+                <p>
+                  Developed a scalable education platform for O/A Level
+                  courses with features like 1-on-1 classes, video lectures,
+                  and performance tracking.
+                </p>
+                <a
+                  class="project-category"
+                  href="../article/torus-academy/torus-academy.html"
+                  >CodeIgniter</a
+                >
+              </div>
+            </article>
+            <article hidden class="project-card" data-categories="laravel">
+              <div class="project-visual">
+                <img
+                  class="project-image"
+                  src="../images/home/projects/saifia-computers.jpg"
+                  alt="Saifia Computers e-commerce website"
+                />
+              </div>
+              <div class="project-copy">
+                <h3>Saifia Computers</h3>
+                <p>
+                  Built a custom eCommerce website for a tech retail brand
+                  with inventory management, secure checkout, and product
+                  categorization.
+                </p>
+                <a
+                  class="project-category"
+                  href="../article/saifia-computers/saifia-computers.html"
+                  >Laravel</a
+                >
+              </div>
+            </article>
+            <article hidden class="project-card" data-categories="react">
+              <div class="project-visual">
+                <img
+                  class="project-image"
+                  src="../images/home/projects/torus-lms.jpg"
+                  alt="Torus LMS learning platform"
+                />
+              </div>
+              <div class="project-copy">
+                <h3>Torus LMS</h3>
+                <p>
+                  Designed and developed a dynamic, scalable web platform for
+                  Torus Academia, an educational institution offering A/O
+                  Level and subject-focused learning through online and
+                  on-site formats. Built for performance and flexibility, the
+                  platform supports course management, student engagement, and
+                  seamless content delivery.
+                </p>
+                <a
+                  class="project-category"
+                  href="../article/torus-lms/torus-lms.html"
+                  >React</a
+                >
+              </div>
+            </article>
+            <article hidden class="project-card" data-categories="shopify">
+              <div class="project-visual">
+                <img
+                  class="project-image"
+                  src="../images/home/projects/herbsdepo.jpg"
+                  alt="HerbsDepo e-commerce store"
+                />
+              </div>
+              <div class="project-copy">
+                <h3>HerbsDepo</h3>
+                <p>
+                  Designed and developed a clean, informative website for
+                  HerbsDepo, a family-owned business with over 30 years in the
+                  Traditional Chinese Medicine industry. Backed by in-house
+                  herbalists and acupuncturists, the platform supports
+                  holistic health with trusted, expert-driven care.
+                </p>
+                <a
+                  class="project-category"
+                  href="../article/herbsdepo/herbsdepo.html"
+                  >Shopify</a
+                >
+              </div>
+            </article>
+            <article hidden class="project-card" data-categories="shopify">
+              <div class="project-visual">
+                <img
+                  class="project-image"
+                  src="../images/home/projects/cards-in-the-gym.jpg"
+                  alt="Cards In The Gym community website"
+                />
+              </div>
+              <div class="project-copy">
+                <h3>Cards Inthegym</h3>
+                <p>
+                  Designed and developed a vibrant, community-focused website
+                  for Cards In The Gym, a platform led by Demy and Fleur that
+                  brings Pokéfans together through engaging livestreams and
+                  authentic Pokémon trading experiences. Built to reflect
+                  their passion, energy, and love for the Pokémon community.
+                </p>
+                <a
+                  class="project-category"
+                  href="../article/cards-inthegym/cards-inthegym.html"
+                  >Shopify</a
+                >
+              </div>
+            </article>
+            <article hidden class="project-card" data-categories="wordpress">
+              <div class="project-visual">
+                <img
+                  class="project-image"
+                  src="../images/home/projects/lovora-care.jpg"
+                  alt="Lovora Care home healthcare platform"
+                />
+              </div>
+              <div class="project-copy">
+                <h3>Lovora Care</h3>
+                <p>
+                  Designed a modern, compassionate web platform for Lovora
+                  Care to simplify home healthcare services, enabling easy
+                  patient support, caregiver coordination, and seamless care
+                  management.
+                </p>
+                <a
+                  class="project-category"
+                  href="../article/lovora-care/lovora-care.html"
+                  >WordPress</a
+                >
+              </div>
+            </article>
+            <article hidden class="project-card" data-categories="wordpress">
+              <div class="project-visual">
+                <img
+                  class="project-image"
+                  src="../images/home/projects/precious-hands-homecare.jpg"
+                  alt="Precious Hands Homecare website"
+                />
+              </div>
+              <div class="project-copy">
+                <h3>Precious Hands Homecare</h3>
+                <p>
+                  Designed a modern, reliable web platform for Precious Hands
+                  Homecare to streamline home healthcare services, patient
+                  care requests, and caregiver management with ease and
+                  accessibility.
+                </p>
+                <a
+                  class="project-category"
+                  href="../article/precious-hands-homecare/precious-hands-homecare.html"
+                  >WordPress</a
+                >
+              </div>
+            </article>
+            <article hidden class="project-card" data-categories="wordpress">
+              <div class="project-visual">
+                <img
+                  class="project-image"
+                  src="../images/home/projects/natt-brothers.jpg"
+                  alt="Natt Brothers medical supplies website"
+                />
+              </div>
+              <div class="project-copy">
+                <h3>Natt Brothers</h3>
+                <p>
+                  Designed and developed a clean, informative website for Natt
+                  Brothers, a leading independent provider of medical,
+                  surgical, and hospital supplies. Covering diagnostics,
+                  disposables, janitorial services, and general order
+                  supplies, the platform highlights their diverse expertise
+                  and commitment to healthcare excellence.
+                </p>
+                <a
+                  class="project-category"
+                  href="../article/natt-brothers/natt-brothers.html"
+                  >WordPress</a
+                >
+              </div>
+            </article>
+            <article hidden class="project-card" data-categories="wordpress">
+              <div class="project-visual">
+                <img
+                  class="project-image"
+                  src="../images/home/projects/braincare.jpg"
+                  alt="Braincare website"
+                />
+              </div>
+              <div class="project-copy">
+                <h3>Braincare</h3>
+                <p>
+                  Designed and developed a modern website for Braincare, a
+                  company helping hybrid and remote teams use technology
+                  mindfully. Braincare fosters inclusive, balanced work
+                  environments where the digital and physical worlds coexist,
+                  creating healthier, more human-centered workplaces.
+                </p>
+                <a
+                  class="project-category"
+                  href="../article/braincare/braincare.html"
+                  >WordPress</a
+                >
+              </div>
+            </article>
+            <article hidden class="project-card" data-categories="wordpress">
+              <div class="project-visual">
+                <img
+                  class="project-image"
+                  src="../images/home/projects/bnw-accountants.jpg"
+                  alt="BNW Accountants website"
+                />
+              </div>
+              <div class="project-copy">
+                <h3>BNW Accountants</h3>
+                <p>
+                  Successfully developed a professional website for BNW, a
+                  trusted partner in financial management empowering
+                  individuals and businesses with reliable, transparent, and
+                  growth-focused financial solutions.
+                </p>
+                <a
+                  class="project-category"
+                  href="../article/bnw-accountants/bnw-accountants.html"
+                  >WordPress</a
+                >
+              </div>
+            </article>
           </div>
-          <details class="projects-more">
-            <summary class="btn btn-primary projects-button">
-              <span class="projects-button-expand">View All Projects</span>
-              <span class="projects-button-collapse">Show Fewer Projects</span>
-              <span aria-hidden="true">→</span>
-            </summary>
-            <div class="project-grid project-grid-more">
-              <article class="project-card" data-categories="codeigniter">
-                <div class="project-visual">
-                  <img
-                    class="project-image"
-                    src="../images/home/projects/open-marketing.jpg"
-                    alt="Open Marketing Space website"
-                  />
-                </div>
-                <div class="project-copy">
-                  <h3>Open Marketing</h3>
-                  <p>
-                    Designed and developed a bold, user-focused website for OMS
-                    - Open Marketing Space, an innovative platform reshaping the
-                    marketing landscape. OMS simplifies the traditional
-                    complexities of ad agencies and marketing firms, offering a
-                    fresh, streamlined approach for modern marketers.
-                  </p>
-                  <a
-                    class="project-category"
-                    href="../codeigniter/codeigniter.html"
-                    >CodeIgniter</a
-                  >
-                </div>
-              </article>
-              <article class="project-card" data-categories="codeigniter">
-                <div class="project-visual">
-                  <img
-                    class="project-image"
-                    src="../images/home/projects/leadaxels.jpg"
-                    alt="Leadaxels marketplace"
-                  />
-                </div>
-                <div class="project-copy">
-                  <h3>Leadaxels</h3>
-                  <p>
-                    Developed a Fiverr-style service and goods marketplace where
-                    businesses create gigs, sell products, and engage with
-                    followers via feeds.
-                  </p>
-                  <a
-                    class="project-category"
-                    href="../codeigniter/codeigniter.html"
-                    >CodeIgniter</a
-                  >
-                </div>
-              </article>
-              <article class="project-card" data-categories="codeigniter">
-                <div class="project-visual">
-                  <img
-                    class="project-image"
-                    src="../images/home/projects/torus-academy.jpg"
-                    alt="Torus Academy education platform"
-                  />
-                </div>
-                <div class="project-copy">
-                  <h3>Torus Academy</h3>
-                  <p>
-                    Developed a scalable education platform for O/A Level
-                    courses with features like 1-on-1 classes, video lectures,
-                    and performance tracking.
-                  </p>
-                  <a
-                    class="project-category"
-                    href="../codeigniter/codeigniter.html"
-                    >CodeIgniter</a
-                  >
-                </div>
-              </article>
-              <article class="project-card" data-categories="laravel">
-                <div class="project-visual">
-                  <img
-                    class="project-image"
-                    src="../images/home/projects/saifia-computers.jpg"
-                    alt="Saifia Computers e-commerce website"
-                  />
-                </div>
-                <div class="project-copy">
-                  <h3>Saifia Computers</h3>
-                  <p>
-                    Built a custom eCommerce website for a tech retail brand
-                    with inventory management, secure checkout, and product
-                    categorization.
-                  </p>
-                  <a class="project-category" href="../laravel/laravel.html"
-                    >Laravel</a
-                  >
-                </div>
-              </article>
-              <article class="project-card" data-categories="react">
-                <div class="project-visual">
-                  <img
-                    class="project-image"
-                    src="../images/home/projects/torus-lms.jpg"
-                    alt="Torus LMS learning platform"
-                  />
-                </div>
-                <div class="project-copy">
-                  <h3>Torus LMS</h3>
-                  <p>
-                    Designed and developed a dynamic, scalable web platform for
-                    Torus Academia, an educational institution offering A/O
-                    Level and subject-focused learning through online and
-                    on-site formats. Built for performance and flexibility, the
-                    platform supports course management, student engagement, and
-                    seamless content delivery.
-                  </p>
-                  <a class="project-category" href="../react/react.html"
-                    >React</a
-                  >
-                </div>
-              </article>
-              <article class="project-card" data-categories="shopify">
-                <div class="project-visual">
-                  <img
-                    class="project-image"
-                    src="../images/home/projects/herbsdepo.jpg"
-                    alt="HerbsDepo e-commerce store"
-                  />
-                </div>
-                <div class="project-copy">
-                  <h3>HerbsDepo</h3>
-                  <p>
-                    Designed and developed a clean, informative website for
-                    HerbsDepo, a family-owned business with over 30 years in the
-                    Traditional Chinese Medicine industry. Backed by in-house
-                    herbalists and acupuncturists, the platform supports
-                    holistic health with trusted, expert-driven care.
-                  </p>
-                  <a class="project-category" href="../shopify/shopify.html"
-                    >Shopify</a
-                  >
-                </div>
-              </article>
-              <article class="project-card" data-categories="shopify">
-                <div class="project-visual">
-                  <img
-                    class="project-image"
-                    src="../images/home/projects/cards-in-the-gym.jpg"
-                    alt="Cards In The Gym community website"
-                  />
-                </div>
-                <div class="project-copy">
-                  <h3>Cards Inthegym</h3>
-                  <p>
-                    Designed and developed a vibrant, community-focused website
-                    for Cards In The Gym, a platform led by Demy and Fleur that
-                    brings Pokéfans together through engaging livestreams and
-                    authentic Pokémon trading experiences. Built to reflect
-                    their passion, energy, and love for the Pokémon community.
-                  </p>
-                  <a class="project-category" href="../shopify/shopify.html"
-                    >Shopify</a
-                  >
-                </div>
-              </article>
-              <article class="project-card" data-categories="wordpress">
-                <div class="project-visual">
-                  <img
-                    class="project-image"
-                    src="../images/home/projects/lovora-care.jpg"
-                    alt="Lovora Care home healthcare platform"
-                  />
-                </div>
-                <div class="project-copy">
-                  <h3>Lovora Care</h3>
-                  <p>
-                    Designed a modern, compassionate web platform for Lovora
-                    Care to simplify home healthcare services, enabling easy
-                    patient support, caregiver coordination, and seamless care
-                    management.
-                  </p>
-                  <a class="project-category" href="../wordpress/wordpress.html"
-                    >WordPress</a
-                  >
-                </div>
-              </article>
-              <article class="project-card" data-categories="wordpress">
-                <div class="project-visual">
-                  <img
-                    class="project-image"
-                    src="../images/home/projects/precious-hands-homecare.jpg"
-                    alt="Precious Hands Homecare website"
-                  />
-                </div>
-                <div class="project-copy">
-                  <h3>Precious Hands Homecare</h3>
-                  <p>
-                    Designed a modern, reliable web platform for Precious Hands
-                    Homecare to streamline home healthcare services, patient
-                    care requests, and caregiver management with ease and
-                    accessibility.
-                  </p>
-                  <a class="project-category" href="../wordpress/wordpress.html"
-                    >WordPress</a
-                  >
-                </div>
-              </article>
-              <article class="project-card" data-categories="wordpress">
-                <div class="project-visual">
-                  <img
-                    class="project-image"
-                    src="../images/home/projects/natt-brothers.jpg"
-                    alt="Natt Brothers medical supplies website"
-                  />
-                </div>
-                <div class="project-copy">
-                  <h3>Natt Brothers</h3>
-                  <p>
-                    Designed and developed a clean, informative website for Natt
-                    Brothers, a leading independent provider of medical,
-                    surgical, and hospital supplies. Covering diagnostics,
-                    disposables, janitorial services, and general order
-                    supplies, the platform highlights their diverse expertise
-                    and commitment to healthcare excellence.
-                  </p>
-                  <a class="project-category" href="../wordpress/wordpress.html"
-                    >WordPress</a
-                  >
-                </div>
-              </article>
-              <article class="project-card" data-categories="wordpress">
-                <div class="project-visual">
-                  <img
-                    class="project-image"
-                    src="../images/home/projects/braincare.jpg"
-                    alt="Braincare website"
-                  />
-                </div>
-                <div class="project-copy">
-                  <h3>Braincare</h3>
-                  <p>
-                    Designed and developed a modern website for Braincare, a
-                    company helping hybrid and remote teams use technology
-                    mindfully. Braincare fosters inclusive, balanced work
-                    environments where the digital and physical worlds coexist,
-                    creating healthier, more human-centered workplaces.
-                  </p>
-                  <a class="project-category" href="../wordpress/wordpress.html"
-                    >WordPress</a
-                  >
-                </div>
-              </article>
-              <article class="project-card" data-categories="wordpress">
-                <div class="project-visual">
-                  <img
-                    class="project-image"
-                    src="../images/home/projects/bnw-accountants.jpg"
-                    alt="BNW Accountants website"
-                  />
-                </div>
-                <div class="project-copy">
-                  <h3>BNW Accountants</h3>
-                  <p>
-                    Successfully developed a professional website for BNW, a
-                    trusted partner in financial management empowering
-                    individuals and businesses with reliable, transparent, and
-                    growth-focused financial solutions.
-                  </p>
-                  <a class="project-category" href="../wordpress/wordpress.html"
-                    >WordPress</a
-                  >
-                </div>
-              </article>
-            </div>
-          </details>
+          <div class="projects-more">
+            <a
+              class="btn btn-primary projects-button"
+              href="../article/article.html"
+            >
+              View All <span aria-hidden="true">&#8594;</span>
+            </a>
+          </div>
         </div>
       </section>
 
@@ -1962,5 +2055,34 @@
         </div>
       </div>
     </footer>
+    <script>
+      const projectFilterButtons = document.querySelectorAll(
+        "[data-project-filter]",
+      );
+      const projectCards = document.querySelectorAll(
+        "#project-grid .project-card",
+      );
+
+      projectFilterButtons.forEach((button) => {
+        button.addEventListener("click", () => {
+          const selectedCategory = button.dataset.projectFilter;
+
+          projectCards.forEach((card) => {
+            const categories = card.dataset.categories.split(/\s+/);
+            card.hidden =
+              selectedCategory === "all"
+                ? !card.hasAttribute("data-featured")
+                : !categories.includes(selectedCategory);
+          });
+
+          projectFilterButtons.forEach((filterButton) => {
+            filterButton.setAttribute(
+              "aria-pressed",
+              String(filterButton === button),
+            );
+          });
+        });
+      });
+    </script>
   </body>
 </html>
