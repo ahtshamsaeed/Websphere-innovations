@@ -193,6 +193,20 @@
   box-shadow: 0 6px 20px rgba(13, 23, 58, 0.1);
 }
 
+.about-stats .stat-icon {
+  flex-basis: 66px;
+  width: 66px;
+  height: 66px;
+}
+
+.about-stats .stat strong {
+  font-size: 32px;
+}
+
+.about-stats .stat small {
+  font-size: 16px;
+}
+
 .about-story {
   padding: clamp(36px, 4vw, 56px) 0 24px;
   background: #fff;
@@ -322,6 +336,9 @@
 
 .about-section-heading .section-title {
   margin-bottom: 0;
+  margin-right: auto;
+  margin-left: auto;
+  text-align: center;
 }
 
 .about-feature-grid {
@@ -380,6 +397,16 @@
     gap: 24px;
   }
 
+  .about-stats .stat-icon {
+    flex-basis: 54px;
+    width: 54px;
+    height: 54px;
+  }
+
+  .about-stats .stat strong {
+    font-size: 29px;
+  }
+
   .about-story > .container {
     grid-template-columns: 1fr;
     gap: 30px;
@@ -422,6 +449,16 @@
 
   .about-stats .stats-grid {
     padding: 16px 10px;
+  }
+
+  .about-stats .stat-icon {
+    flex-basis: 50px;
+    width: 50px;
+    height: 50px;
+  }
+
+  .about-stats .stat strong {
+    font-size: 28px;
   }
 
   .about-story {

@@ -101,7 +101,7 @@
                 <a class="nav-link" href="../home/home.html#home">Home</a>
               </li>
               <li class="nav-item">
-                <a class="nav-link" href="../about/about.html">About</a>
+                <a class="nav-link" href="../about/about.html">About Us</a>
               </li>
               <li class="nav-item">
                 <a class="nav-link" href="../services/services.html"
@@ -147,14 +147,9 @@
         <div class="container contact-hero-inner">
           <h1>CONTACT US</h1>
           <p>
-            We aim to establish long-term customer relationships based on trust
-            and a commitment to produce best business opportunities. We
-            understand that our success depends on our clients &ndash;
-            that&rsquo;s why the success of your business is our highest
-            priority. websphere innovations is a small company which means that
-            we keep a very close relationship with all our clients and give them
-            the honor. You can contact us by any of the methods below and we
-            shall try our best to get back to you within 24 working hours.
+            Have a project in mind? Tell us about your goals and requirements
+            below. We&rsquo;ll help you find the right solution, answer your
+            questions, and respond within 24 working hours.
           </p>
         </div>
       </section>
@@ -234,22 +229,6 @@
               <div>
                 <h3>Office Hours</h3>
                 <p>Monday to Friday<br />9:00 AM &ndash; 9:00 PM</p>
-              </div>
-            </div>
-            <div class="contact-note">
-              <span class="contact-method-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24">
-                  <path d="M12 3a9 9 0 1 0 9 9" />
-                  <path d="M12 7v5l3 2" />
-                  <path d="M16 5h5v5" />
-                </svg>
-              </span>
-              <div>
-                <h3>We&rsquo;re here to help</h3>
-                <p>
-                  Share your project details and we&rsquo;ll respond within 24
-                  working hours.
-                </p>
               </div>
             </div>
           </section>
@@ -527,7 +506,7 @@
                   </select>
                 </div>
                 <fieldset class="contact-field contact-interest">
-                  <legend>Interested In?*</legend>
+                  <legend>Interested In? (Optional)</legend>
                   <div class="contact-checkboxes">
                     <label
                       ><input
@@ -613,7 +592,7 @@
 
       <section class="contact-cta" aria-labelledby="contact-cta-title">
         <div class="container contact-cta-inner">
-          <h2 id="contact-cta-title">Ready to Transform Your Business?</h2>
+          <h2 id="contact-cta-title">Ready to Transform<br />Your Business?</h2>
           <div class="contact-cta-actions">
             <a class="btn btn-primary" href="#contact-form"
               >Let's Talk <span aria-hidden="true">→</span></a
@@ -775,37 +754,5 @@
         </div>
       </div>
     </footer>
-    <script>
-      const contactForm = document.querySelector(".contact-form");
-      const requiredTextFields = contactForm.querySelectorAll(
-        'input[required]:not([type="checkbox"]), textarea[required]',
-      );
-      requiredTextFields.forEach((field) => {
-        const validateNotBlank = () => {
-          field.setCustomValidity(
-            field.value.trim() ? "" : "This field is required.",
-          );
-        };
-        field.addEventListener("input", validateNotBlank);
-        validateNotBlank();
-      });
-
-      const interestOptions = contactForm.querySelectorAll(
-        '.contact-interest input[type="checkbox"]',
-      );
-      const requiredInterest = interestOptions[0];
-      const validateInterest = () => {
-        const hasSelection = Array.from(interestOptions).some(
-          (option) => option.checked,
-        );
-        requiredInterest.setCustomValidity(
-          hasSelection ? "" : "Please select at least one area of interest.",
-        );
-      };
-      interestOptions.forEach((option) => {
-        option.addEventListener("change", validateInterest);
-      });
-      validateInterest();
-    </script>
   </body>
 </html>

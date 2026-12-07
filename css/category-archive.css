@@ -214,14 +214,10 @@
 }
 
 .category-post-copy p {
-  display: -webkit-box;
-  overflow: hidden;
   margin: 12px 0 18px;
-  color: #555f73;
+  color: #111827;
   font-size: 15px;
   line-height: 1.65;
-  -webkit-box-orient: vertical;
-  -webkit-line-clamp: 4;
 }
 
 .category-post-link {
@@ -298,7 +294,7 @@
 
 .category-article-copy p:last-child {
   margin: 0;
-  color: #424d62;
+  color: #111827;
   font-size: 17px;
   line-height: 1.8;
 }

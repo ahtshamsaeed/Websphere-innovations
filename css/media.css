@@ -3,6 +3,10 @@
     transform: translateY(-8px);
   }
 
+  .hero-art {
+    transform: translateY(10px);
+  }
+
   .container {
     max-width: 960px;
   }
@@ -480,13 +484,13 @@
   }
 
   .stat-icon {
-    flex-basis: 45px;
-    width: 45px;
-    height: 45px;
+    flex-basis: 48px;
+    width: 48px;
+    height: 48px;
   }
 
   .stat strong {
-    font-size: 26px;
+    font-size: 27px;
   }
 
   .projects-section {
@@ -503,18 +507,19 @@
     gap: 8px;
   }
 
-  .project-filters a {
+  .project-filters label {
     font-size: 14px;
     padding: 7px 10px;
   }
 
   .project-grid {
+    width: 100%;
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 12px;
   }
 
   .project-visual {
-    height: 110px;
+    height: 130px;
   }
 
   .project-copy {
@@ -540,7 +545,7 @@
   }
 
   .project-card:last-child .project-visual {
-    height: 145px;
+    height: 165px;
   }
 
   .reasons-section {
@@ -628,8 +633,8 @@
   }
 
   .footer-grid {
-    grid-template-columns: repeat(2, 1fr);
-    gap: 28px 20px;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px 18px;
   }
 
   .footer-about {
@@ -639,9 +644,9 @@
   .footer-bottom {
     flex-wrap: wrap;
     justify-content: center;
-    gap: 20px;
-    margin-top: 42px;
-    padding-top: 22px;
+    gap: 16px;
+    margin-top: 32px;
+    padding-top: 20px;
   }
 
   .footer-copyright {
@@ -729,7 +734,7 @@
 
   .project-visual,
   .project-card:last-child .project-visual {
-    height: 150px;
+    height: 170px;
   }
 
   .project-copy h3 {
@@ -746,11 +751,11 @@
   }
 
   .footer-grid {
-    grid-template-columns: 1fr;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
   .footer-about {
-    grid-column: auto;
+    grid-column: 1 / -1;
   }
 
   .footer-social {

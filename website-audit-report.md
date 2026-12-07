@@ -14,7 +14,7 @@ No critical or high-severity defects remain from the checks completed. The remai
 |---|---:|
 | HTML routes | 78 (77 content pages plus root redirect) |
 | Individual article/detail pages | 40 |
-| Buttons | 10 found; 9 category-filter buttons clicked; form submit not activated |
+| Buttons / filters | 1 submit button; 9 CSS-only category filters |
 | Anchor links | 1,295 hrefs audited; local targets and fragments checked |
 | Unique external URLs | 32 checked; follow-up GET checks performed |
 | Forms | 1 contact form |
@@ -23,7 +23,7 @@ No critical or high-severity defects remain from the checks completed. The remai
 | Image references | 348 |
 | Image files / total size | 193 / 14.2 MiB |
 | Images marked for lazy loading | 181 of 348 |
-| Stylesheet references / external script references | 169 / 0 (2 inline script blocks remain) |
+| Stylesheet references / JavaScript script blocks | 169 / 0 (no inline or external scripts) |
 
 Viewports tested: 320, 360, 375, 390, 430, 576, 768, 992, 1024, 1280, 1366, 1440, and 1920 pixels.
 
@@ -40,9 +40,10 @@ Viewports tested: 320, 360, 375, 390, 430, 576, 768, 992, 1024, 1280, 1366, 1440
 - The 20 largest PNG assets were converted to WebP, reducing the image directory from 34.7 MiB to 14.2 MiB. Below-the-fold images now use native lazy loading while header, hero, and first-content images remain eager.
 - No browser console errors, uncaught page errors, or failed browser requests were observed during the route sweep.
 - After the audit, the injected global menu was removed from 12 project/case-study detail pages. All 12 still returned successfully, retained their local header links, and had no overflow at 320, 768, or 1280 pixels.
-- All nine homepage category filters were exercised; the visible card counts matched the available category entries. The six project-category tabs were also exercised.
+- All nine homepage project filters now use native radio inputs and CSS; each displayed the expected category card count in Chromium.
+- The contact form uses browser-native HTML validation for required fields and email/phone formats; interest selection is optional because the grouped checkbox rule previously depended on JavaScript.
 - Mobile navigation opened through its visible hamburger label and exposed its menu links.
-- The contact form rejected an empty form and invalid email/phone values; a fully populated test form passed native validation. No message was submitted.
+- The contact form's required fields and email/phone formats use browser-native HTML validation. Interest category selection is optional because it previously depended on JavaScript. No message was submitted.
 - No duplicate page titles, missing page titles, missing H1s on content pages, or unlabeled form controls were found. The root document is an intentional redirect.
 - No video or iframe media was found.
 
@@ -74,4 +75,4 @@ Viewports tested: 320, 360, 375, 390, 430, 576, 768, 992, 1024, 1280, 1366, 1440
 
 ## Retest status
 
-The three confirmed audit fixes passed focused validation and the complete 77-page × 13-width Chromium sweep. The navigation removal passed a separate 12-page, three-width check. After the follow-up image and form updates, eight key routes returned HTTP 200, all rendered images on those routes decoded, and all 20 WebP assets decoded in Chromium. The contact form was not submitted; no real inquiry was sent. The remaining form delivery limitation requires a backend if automatic delivery is desired.
+The three confirmed audit fixes passed focused validation and the complete 77-page × 13-width Chromium sweep. The navigation removal passed a separate 12-page, three-width check. After the follow-up image and form updates, eight key routes returned HTTP 200, all rendered images on those routes decoded, and all 20 WebP assets decoded in Chromium. All nine CSS-only homepage filters displayed the expected cards, and the contact form's native validation was verified without submitting it. The remaining form delivery limitation requires a backend if automatic delivery is desired.

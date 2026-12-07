@@ -644,17 +644,24 @@
   justify-content: flex-start;
 }
 
+.solutions-cta-actions .solutions-button {
+  min-width: 190px;
+  min-height: 56px;
+  padding: 16px 24px;
+  font-size: 18px;
+}
+
 .solutions-button-light {
-  border-color: #fff;
-  background: #fff;
-  color: var(--navy);
+  border-color: rgba(255, 255, 255, 0.7);
+  background: transparent;
+  color: #fff;
 }
 
 .solutions-button-light:hover,
 .solutions-button-light:focus-visible {
-  border-color: #e9f4ff;
-  background: #e9f4ff;
-  color: var(--navy);
+  border-color: #fff;
+  background: rgba(255, 255, 255, 0.14);
+  color: #fff;
 }
 
 .solutions-button-outline {
