@@ -95,7 +95,7 @@
                 <a class="nav-link" href="#home" aria-current="page">Home</a>
               </li>
               <li class="nav-item">
-                <a class="nav-link" href="../about/about.html">About</a>
+                <a class="nav-link" href="../about/about.html">About Us</a>
               </li>
               <li class="nav-item">
                 <a class="nav-link" href="../services/services.html"
@@ -627,6 +627,61 @@
 
       <section class="section projects-section" id="projects">
         <div class="container">
+          <input
+            class="project-filter-input"
+            type="radio"
+            name="project-filter"
+            id="project-filter-all"
+            checked
+          />
+          <input
+            class="project-filter-input"
+            type="radio"
+            name="project-filter"
+            id="project-filter-codeigniter"
+          />
+          <input
+            class="project-filter-input"
+            type="radio"
+            name="project-filter"
+            id="project-filter-education"
+          />
+          <input
+            class="project-filter-input"
+            type="radio"
+            name="project-filter"
+            id="project-filter-healthcare"
+          />
+          <input
+            class="project-filter-input"
+            type="radio"
+            name="project-filter"
+            id="project-filter-laravel"
+          />
+          <input
+            class="project-filter-input"
+            type="radio"
+            name="project-filter"
+            id="project-filter-react"
+          />
+          <input
+            class="project-filter-input"
+            type="radio"
+            name="project-filter"
+            id="project-filter-shopify"
+          />
+          <input
+            class="project-filter-input"
+            type="radio"
+            name="project-filter"
+            id="project-filter-software-development"
+          />
+          <input
+            class="project-filter-input"
+            type="radio"
+            name="project-filter"
+            id="project-filter-wordpress"
+          />
           <div class="projects-heading">
             <div>
               <p class="eyebrow">OUR PROJECTS</p>
@@ -635,74 +690,23 @@
                 <span class="text-nowrap">Real Results</span>
               </h2>
             </div>
-            <nav
+            <div
               class="project-filters"
+              role="group"
               aria-label="Filter projects by category"
             >
-              <button
-                type="button"
-                data-project-filter="all"
-                aria-pressed="true"
+              <label for="project-filter-all">All</label>
+              <label for="project-filter-codeigniter">CodeIgniter</label>
+              <label for="project-filter-education">Education</label>
+              <label for="project-filter-healthcare">Healthcare</label>
+              <label for="project-filter-laravel">Laravel</label>
+              <label for="project-filter-react">React</label>
+              <label for="project-filter-shopify">Shopify</label>
+              <label for="project-filter-software-development"
+                >Software Development</label
               >
-                All
-              </button>
-              <button
-                type="button"
-                data-project-filter="codeigniter"
-                aria-pressed="false"
-              >
-                CodeIgniter
-              </button>
-              <button
-                type="button"
-                data-project-filter="education"
-                aria-pressed="false"
-              >
-                Education
-              </button>
-              <button
-                type="button"
-                data-project-filter="healthcare"
-                aria-pressed="false"
-              >
-                Healthcare
-              </button>
-              <button
-                type="button"
-                data-project-filter="laravel"
-                aria-pressed="false"
-              >
-                Laravel
-              </button>
-              <button
-                type="button"
-                data-project-filter="react"
-                aria-pressed="false"
-              >
-                React
-              </button>
-              <button
-                type="button"
-                data-project-filter="shopify"
-                aria-pressed="false"
-              >
-                Shopify
-              </button>
-              <button
-                type="button"
-                data-project-filter="software-development"
-                aria-pressed="false"
-              >
-                Software Development
-              </button>
-              <button
-                type="button"
-                data-project-filter="wordpress"
-                aria-pressed="false"
-              >
-                WordPress
-              </button>
-            </nav>
+              <label for="project-filter-wordpress">WordPress</label>
+            </div>
           </div>
           <div class="project-grid" id="project-grid">
             <article
@@ -853,7 +857,7 @@
                 >
               </div>
             </article>
-            <article hidden class="project-card" data-categories="codeigniter">
+            <article class="project-card" data-categories="codeigniter">
               <div class="project-visual">
                 <img
                   class="project-image"
@@ -877,7 +881,7 @@
                 >
               </div>
             </article>
-            <article hidden class="project-card" data-categories="codeigniter">
+            <article class="project-card" data-categories="codeigniter">
               <div class="project-visual">
                 <img
                   class="project-image"
@@ -899,7 +903,7 @@
                 >
               </div>
             </article>
-            <article hidden class="project-card" data-categories="codeigniter">
+            <article class="project-card" data-categories="codeigniter">
               <div class="project-visual">
                 <img
                   class="project-image"
@@ -921,7 +925,7 @@
                 >
               </div>
             </article>
-            <article hidden class="project-card" data-categories="laravel">
+            <article class="project-card" data-categories="laravel">
               <div class="project-visual">
                 <img
                   class="project-image"
@@ -943,7 +947,7 @@
                 >
               </div>
             </article>
-            <article hidden class="project-card" data-categories="react">
+            <article class="project-card" data-categories="react">
               <div class="project-visual">
                 <img
                   class="project-image"
@@ -968,7 +972,7 @@
                 >
               </div>
             </article>
-            <article hidden class="project-card" data-categories="shopify">
+            <article class="project-card" data-categories="shopify">
               <div class="project-visual">
                 <img
                   class="project-image"
@@ -992,7 +996,7 @@
                 >
               </div>
             </article>
-            <article hidden class="project-card" data-categories="shopify">
+            <article class="project-card" data-categories="shopify">
               <div class="project-visual">
                 <img
                   class="project-image"
@@ -1016,7 +1020,7 @@
                 >
               </div>
             </article>
-            <article hidden class="project-card" data-categories="wordpress">
+            <article class="project-card" data-categories="wordpress">
               <div class="project-visual">
                 <img
                   class="project-image"
@@ -1039,7 +1043,7 @@
                 >
               </div>
             </article>
-            <article hidden class="project-card" data-categories="wordpress">
+            <article class="project-card" data-categories="wordpress">
               <div class="project-visual">
                 <img
                   class="project-image"
@@ -1062,7 +1066,7 @@
                 >
               </div>
             </article>
-            <article hidden class="project-card" data-categories="wordpress">
+            <article class="project-card" data-categories="wordpress">
               <div class="project-visual">
                 <img
                   class="project-image"
@@ -1087,7 +1091,7 @@
                 >
               </div>
             </article>
-            <article hidden class="project-card" data-categories="wordpress">
+            <article class="project-card" data-categories="wordpress">
               <div class="project-visual">
                 <img
                   class="project-image"
@@ -1111,7 +1115,7 @@
                 >
               </div>
             </article>
-            <article hidden class="project-card" data-categories="wordpress">
+            <article class="project-card" data-categories="wordpress">
               <div class="project-visual">
                 <img
                   class="project-image"
@@ -1892,7 +1896,7 @@
       <section class="cta-section" id="contact">
         <div class="container cta-inner">
           <div>
-            <h2>Ready To Transform Your<br />Business?</h2>
+            <h2>Ready To Transform<br />Your Business?</h2>
             <p>Let's build something amazing together.</p>
           </div>
           <div class="cta-actions">
@@ -2056,34 +2060,5 @@
         </div>
       </div>
     </footer>
-    <script>
-      const projectFilterButtons = document.querySelectorAll(
-        "[data-project-filter]",
-      );
-      const projectCards = document.querySelectorAll(
-        "#project-grid .project-card",
-      );
-
-      projectFilterButtons.forEach((button) => {
-        button.addEventListener("click", () => {
-          const selectedCategory = button.dataset.projectFilter;
-
-          projectCards.forEach((card) => {
-            const categories = card.dataset.categories.split(/\s+/);
-            card.hidden =
-              selectedCategory === "all"
-                ? !card.hasAttribute("data-featured")
-                : !categories.includes(selectedCategory);
-          });
-
-          projectFilterButtons.forEach((filterButton) => {
-            filterButton.setAttribute(
-              "aria-pressed",
-              String(filterButton === button),
-            );
-          });
-        });
-      });
-    </script>
   </body>
 </html>
